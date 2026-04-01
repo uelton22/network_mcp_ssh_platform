@@ -1,0 +1,3 @@
+<group name="interfaces" method="table">
+{{ name | re("\\S+") }}  {{ ip_address }}/{{ mask }}  {{ physical_status }}  {{ protocol_status }}
+</group>

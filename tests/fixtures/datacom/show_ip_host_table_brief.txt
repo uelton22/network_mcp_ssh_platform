@@ -1,0 +1,30 @@
+VRF-name  Address          MAC                Logical-interface  Physical-interface           Type     
+-------------------------------------------------------------------------------------------------------
+global    100.76.44.45     70:cd:91:cd:2c:bb  l3-vlan 814        lag-1                        dynamic  
+global    100.76.44.46     70:cd:91:0f:5a:ac  l3-vlan 814        -                            local    
+global    100.76.125.5     70:cd:91:0f:5a:ac  l3-vlan 40         -                            local    
+global    100.76.125.6     00:04:df:0f:5d:ef  l3-vlan 40         ten-gigabit-ethernet-1/1/8   dynamic  
+global    100.76.125.9     70:cd:91:0f:5a:ac  l3-vlan 50         -                            local    
+global    100.76.125.17    70:cd:91:0f:5a:ac  l3-vlan 4078       -                            local    
+global    100.76.125.18    70:b6:4f:0e:eb:21  l3-vlan 4078       ten-gigabit-ethernet-1/1/3   dynamic  
+global    100.76.125.21    70:cd:91:0f:5a:ac  l3-vlan 3000       -                            local    
+global    100.76.125.22    00:04:df:23:7b:8f  l3-vlan 3000       ten-gigabit-ethernet-1/1/8   dynamic  
+global    100.76.125.37    70:cd:91:0f:5a:ac  l3-vlan 3009       -                            local    
+global    100.76.125.38    70:cd:91:2f:17:79  l3-vlan 3009       ten-gigabit-ethernet-1/1/8   dynamic  
+global    100.76.125.209   70:cd:91:0f:5a:ac  l3-vlan 30         -                            local    
+global    100.76.126.17    70:cd:91:0f:5a:ac  l3-vlan 4084       -                            local    
+global    100.76.126.19    64:d1:54:7c:2e:82  l3-vlan 4084       ten-gigabit-ethernet-1/1/3   dynamic  
+global    100.76.126.20    b8:69:f4:fd:d6:f2  l3-vlan 4084       ten-gigabit-ethernet-1/1/3   dynamic  
+global    100.76.127.1     70:cd:91:0f:5a:ac  l3-vlan 338        -                            local    
+global    100.76.129.41    70:cd:91:0f:5a:ac  l3-vlan 815        -                            local    
+global    100.76.129.42    70:cd:91:0a:24:47  l3-vlan 815        lag-2                        dynamic  
+global    100.76.129.65    70:cd:91:0f:5a:ac  l3-vlan 859        -                            local    
+global    100.76.129.66    70:cd:91:0f:bf:9c  l3-vlan 859        lag-4                        dynamic  
+global    100.76.129.117   70:cd:91:0f:5a:ac  l3-vlan 4091       -                            local    
+global    100.76.129.129   70:cd:91:0f:5a:ac  l3-vlan 803        -                            local    
+global    100.76.129.130   70:cd:91:af:14:73  l3-vlan 803        lag-32                       dynamic  
+global    100.76.129.255   70:cd:91:0f:5a:ac  loopback-0         -                            local    
+global    100.76.154.1     70:cd:91:cd:06:b4  l3-vlan 850        ten-gigabit-ethernet-1/1/12  dynamic  
+global    100.76.154.2     70:cd:91:0f:5a:ac  l3-vlan 850        -                            local    
+global    172.16.129.129   70:cd:91:0f:5a:ac  l3-vlan 4022       -                            local    
+global    172.16.129.130   18:81:ed:4f:da:f6  l3-vlan 4022       ten-gigabit-ethernet-1/1/16  dynamic 

@@ -1,0 +1,3 @@
+<group name="vlans" method="table">
+{{ vlan_id | re("\\d+") | to_int }}  {{ type }}  {{ ports | ORPHRASE | default("") }}
+</group>

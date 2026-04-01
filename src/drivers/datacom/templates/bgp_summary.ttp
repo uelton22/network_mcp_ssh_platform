@@ -1,0 +1,3 @@
+<group name="peers">
+{{ peer_address | re("\\d+\\.\\d+\\.\\d+\\.\\d+") }}  {{ version | to_int }}  {{ remote_as | to_int }}  {{ msg_rcvd }}  {{ msg_sent }}  {{ uptime }}  {{ state_pfxrcd }}
+</group>

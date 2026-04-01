@@ -1,0 +1,41 @@
+---
+description: Structured error handling with typed exceptions and classification
+globs: src/**/*.py
+alwaysApply: false
+---
+
+# Error Handling
+
+All errors must be caught, classified, and returned structured.
+
+## Error Hierarchy
+
+```python
+class NetworkPlatformError(Exception):
+    """Base exception for the platform."""
+
+class SSHConnectionError(NetworkPlatformError):
+    device: str
+    reason: str
+
+class CommandExecutionError(NetworkPlatformError):
+    device: str
+    command: str
+    reason: str
+
+class CommandTimeoutError(CommandExecutionError):
+    timeout: float
+
+class ParsingError(NetworkPlatformError):
+    command: str
+    vendor: str
+
+class UnsupportedVendorError(NetworkPlatformError):
+    vendor: str
+```
+
+## Rules
+- Never raise raw exceptions to MCP clients
+- Always include device context in error messages
+- Use `tenacity` for retry logic with exponential backoff
+- Log all errors with structured logging (structlog)

@@ -1,0 +1,16 @@
+-------------------------------------------------------------------------------
+MAC Address    VLAN/VSI/BD                       Learned-From        Type      
+-------------------------------------------------------------------------------
+0050-56bf-3f9f -/WANGUARD-SERVER-FLOW-BGPS/-     Eth-Trunk126        dynamic   
+e8eb-d3ae-a36b -/WANGUARD-SERVER-FLOW-BGPS/-     Eth-Trunk126        dynamic   
+f83e-950a-6b37 -/WANGUARD-SERVER-FLOW-BGPS/-     Eth-Trunk5          dynamic   
+48a9-8aa8-1691 -/NSA/-                           Eth-Trunk126        dynamic   
+f83e-950a-6b37 -/NSA/-                           Eth-Trunk5          dynamic   
+c45e-5c94-230c 701/-/-                           Eth-Trunk6          dynamic   
+70cd-91cd-9475 810/-/-                           Eth-Trunk31         dynamic   
+70cd-91e1-b333 886/-/-                           Eth-Trunk126        dynamic   
+70cd-9167-599d 902/-/-                           Eth-Trunk4          dynamic   
+70cd-91ed-933f 915/-/-                           Eth-Trunk16         dynamic   
+
+-------------------------------------------------------------------------------
+Total items displayed = 10 

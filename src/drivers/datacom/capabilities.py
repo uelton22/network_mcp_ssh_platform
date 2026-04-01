@@ -1,0 +1,26 @@
+from __future__ import annotations
+
+DATACOM_CAPABILITIES: dict[str, bool] = {
+    "interfaces": True,
+    "vlans": True,
+    "mac_table": True,
+    "arp_table": True,
+    "lag": True,
+    "mclag": True,
+    "ospf": True,
+    "ospfv3": True,
+    "bgp": True,
+    "isis": False,
+    "mpls": True,
+    "ldp": True,
+    "rsvp_te": True,
+    "vpls": True,
+    "vpws": True,
+    "l3vpn": True,
+    "lldp": True,
+    "bfd": True,
+    "vrrp": False,
+    "stp": True,
+    "config_commit": True,
+    "json_output": False,
+}

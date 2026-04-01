@@ -1,0 +1,3 @@
+<group name="entries" method="table">
+{{ ip_address }}  {{ mac_address }}  {{ expire }}  {{ type }}  {{ interface }}
+</group>

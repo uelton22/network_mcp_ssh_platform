@@ -1,0 +1,3 @@
+<group name="sessions" method="table">
+{{ peer_lsr_id }}  {{ state }}  {{ fec_sent }}  {{ fec_rcv }}  {{ in_label }}  {{ out_label }}
+</group>

@@ -1,0 +1,40 @@
+---
+description: TDD workflow for all CLI parsers - fixtures first, test first, then template
+globs: "tests/**/*.py,src/drivers/**/templates/**"
+alwaysApply: false
+---
+
+# TDD for Parsers
+
+Every TTP template must be developed using Test-Driven Development.
+
+## Workflow
+1. Capture real CLI output → `tests/fixtures/<vendor>/<command>.txt`
+2. Write failing test → `tests/unit/test_parsers/test_<vendor>_parsers.py`
+3. Create TTP template → `src/drivers/<vendor>/templates/<command>.ttp`
+4. Make test pass
+5. Add edge cases: `_empty.txt`, `_single.txt`, `_many.txt`
+
+## Test Structure
+
+```python
+FIXTURES = Path(__file__).parent.parent.parent / "fixtures" / "huawei"
+
+class TestDisplayInterfaceBrief:
+    def test_parse_normal(self, parser):
+        output = (FIXTURES / "display_interface_brief.txt").read_text()
+        result = parser.parse_interface_brief(output)
+        assert len(result) > 0
+        assert result[0].oper_status in ("up", "down")
+
+    def test_parse_empty(self, parser):
+        output = (FIXTURES / "display_interface_brief_empty.txt").read_text()
+        result = parser.parse_interface_brief(output)
+        assert result == []
+```
+
+## Fixture Rules
+- Real output only — no fabricated data
+- Complete output — no truncation
+- Clean output — remove command echo and trailing prompt
+- Minimum 3 fixtures per command: normal, empty, single

@@ -1,0 +1,8 @@
+<group name="services">
+*Client Interface : {{ interface | ORPHRASE }}
+VC State : {{ state }}
+VC ID : {{ vc_id }}
+VC Type : {{ type }}
+Destination : {{ peer_address }}
+link state : {{ link_state }}
+</group>

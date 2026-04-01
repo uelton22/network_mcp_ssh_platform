@@ -1,0 +1,3 @@
+<group name="device_hostname">
+sysname {{ hostname }}
+</group>

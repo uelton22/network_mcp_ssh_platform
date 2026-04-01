@@ -1,0 +1,3 @@
+<group name="neighbors" method="table">
+{{ area_id }}  {{ interface }}  {{ router_id }}  {{ state }}
+</group>

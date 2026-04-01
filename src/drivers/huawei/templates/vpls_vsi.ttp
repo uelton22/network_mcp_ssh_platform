@@ -1,0 +1,3 @@
+<group name="services" method="table">
+{{ vsi_name }}  {{ discovery_style }}  {{ pw_type }}  {{ mac_learn }}  {{ encap_type }}  {{ mtu | re("\\d+") | to_int }}  {{ state }}
+</group>

@@ -1,0 +1,33 @@
+---
+description: Huawei VRP driver specifics - prompts, commands, config mode, interface names
+globs: src/drivers/huawei/**/*.py
+alwaysApply: false
+---
+
+# Huawei VRP Driver
+
+## CLI Specifics
+- **Show prefix:** `display`
+- **Config entry:** `system-view`
+- **Config exit:** `return`
+- **Save:** `save` (user view)
+- **Undo:** `undo <command>`
+- **Pager disable:** `screen-length 0 temporary`
+- **Prompts:** `<hostname>` (user), `[hostname]` (config)
+
+## Interface Names
+| Type | Format | Example |
+|------|--------|---------|
+| GE | `GigabitEthernet{s}/{ss}/{p}` | `GigabitEthernet0/0/1` |
+| 10GE | `10GE{s}/{ss}/{p}` | `10GE0/0/1` |
+| 40GE | `40GE{s}/{ss}/{p}` | `40GE0/0/1` |
+| LAG | `Eth-Trunk{id}` | `Eth-Trunk1` |
+| VLANIF | `Vlanif{id}` | `Vlanif100` |
+| Loopback | `LoopBack{id}` | `LoopBack0` |
+
+## Key Commands Reference
+See `docs/drivers/huawei-knowledge-base.md` for full command map.
+
+## Config Mode Notes
+- `display` commands work in `system-view` (no `do` needed)
+- Config is NOT commit-based — use `save` in user view to persist

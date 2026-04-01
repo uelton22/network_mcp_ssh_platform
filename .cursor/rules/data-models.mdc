@@ -1,0 +1,39 @@
+---
+description: Pydantic data models for all structured data - validation and normalization
+globs: src/models/**/*.py
+alwaysApply: false
+---
+
+# Data Models
+
+All data structures use Pydantic v2 BaseModel.
+
+## Rules
+- All models defined in `src/models/`
+- Use Python 3.12+ types: `str | None`, `list[str]`
+- Use `Literal` for enumerated values
+- All tools return Pydantic-serialized data
+- Both `vendor_name` (original) and `name` (normalized) stored for interfaces
+
+## Model Pattern
+
+```python
+from pydantic import BaseModel, Field
+from typing import Literal
+from datetime import datetime
+
+class Interface(BaseModel):
+    device_id: str
+    name: str                                    # Normalized
+    vendor_name: str                             # Original vendor name
+    type: Literal["physical", "virtual", "loopback", "lag", "vlanif"]
+    admin_status: Literal["up", "down"]
+    oper_status: Literal["up", "down"]
+    speed: int | None = Field(None, description="Speed in Mbps")
+    description: str | None = None
+```
+
+## Normalization
+- Speeds → Mbps (1G=1000, 10G=10000)
+- Status → lowercase "up"/"down"
+- Interface names → normalized short form

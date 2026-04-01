@@ -1,0 +1,36 @@
+---
+description: Module structure and dependency rules between packages
+alwaysApply: true
+---
+
+# Project Structure
+
+```
+src/
+  mcp_server/    → MCP tool definitions
+  core/          → Workflow engine, task queue, scheduler
+  ssh_engine/    → SSH connection management (standalone)
+  drivers/       → Vendor-specific implementations
+  parsers/       → Parsing engine (TTP, TextFSM)
+  models/        → Pydantic data models
+  cache/         → Caching layer
+  observability/ → Logging, metrics, tracing
+tests/
+  fixtures/      → CLI output samples per vendor
+  unit/          → Unit tests
+  integration/   → Integration tests
+```
+
+## Dependency Rules
+
+| Module | Can Import From |
+|--------|----------------|
+| `mcp_server` | `core`, `models` |
+| `core` | `drivers`, `parsers`, `models`, `cache` |
+| `drivers` | `ssh_engine`, `parsers`, `models` |
+| `parsers` | `models` |
+| `ssh_engine` | nothing (standalone) |
+| `models` | nothing (standalone) |
+| `cache` | `models` |
+
+**Forbidden:** circular imports, `ssh_engine` importing from `drivers`, `models` importing from any other module.

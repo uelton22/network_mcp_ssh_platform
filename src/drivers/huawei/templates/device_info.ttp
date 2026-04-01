@@ -1,0 +1,4 @@
+<group name="device_info">
+VRP (R) software, Version {{ version }} {{ _ver_suffix | ORPHRASE }}
+HUAWEI {{ model }} {{ model_rest | ORPHRASE }}
+</group>

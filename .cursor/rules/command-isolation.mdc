@@ -1,0 +1,32 @@
+---
+description: CLI commands must only exist in driver command maps, never hardcoded elsewhere
+globs: src/**/*.py
+alwaysApply: false
+---
+
+# Command Isolation
+
+All CLI commands must be defined in `src/drivers/<vendor>/commands.py`.
+
+## Rules
+- Never hardcode CLI strings outside command maps
+- Commands use parameter interpolation: `"display interface {interface}"`
+- No raw `display`, `show`, `system-view`, `config terminal` strings in tools or workflows
+
+## Command Map Pattern
+
+```python
+# src/drivers/huawei/commands.py
+HUAWEI_COMMANDS = {
+    "interfaces_brief": "display interface brief",
+    "interface_detail": "display interface {interface}",
+    "ospf_neighbors":   "display ospf peer brief",
+}
+
+# src/drivers/datacom/commands.py
+DATACOM_COMMANDS = {
+    "interfaces_brief": "show interface link",
+    "interface_detail": "show interface {type} {id}",
+    "ospf_neighbors":   "show ip ospf neighbor brief",
+}
+```

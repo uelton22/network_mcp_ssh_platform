@@ -1,0 +1,3 @@
+<group name="entries">
+{{ vrf }}  {{ ip_address | re("\\d+\\.\\d+\\.\\d+\\.\\d+") }}  {{ mac_address | re("[0-9a-f:]+") }}  {{ rest_data | ORPHRASE }}
+</group>

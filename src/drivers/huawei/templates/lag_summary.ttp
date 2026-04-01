@@ -1,0 +1,9 @@
+<group name="lags">
+{{ name }}'s state information is:
+WorkingMode: {{ mode }}  {{ ignore | ORPHRASE }}
+Least Active-linknumber: {{ min_links }}  {{ ignore | ORPHRASE }}
+Operate status: {{ status }}  Number Of Up Member Port: {{ up_count }}
+<group name="members" method="table">
+{{ interface_name | re("\\S+") }}  {{ status }}  {{ weight }}
+</group>
+</group>

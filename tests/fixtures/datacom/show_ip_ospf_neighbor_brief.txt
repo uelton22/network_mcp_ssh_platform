@@ -1,0 +1,12 @@
+
+State codes: atmpt - attempt; exchg - exchange; exst - exchange start;
+             load - loading; 2-way - two-way;
+Neighbor interface state codes:
+  BDR - backup designated router; DR - designated router;
+  ODR - other designated router; P2P - point-to-point;
+
+Neighbor-ID     Pri State If-state Interface-address Interface-name
+--------------- --- ----- -------- ----------------- ------------------------------------------------------------
+172.16.239.255  1   full  P2P      172.16.239.9      DF-ELETRONET-VL812-lag-10
+172.17.9.254    1   full  P2P      172.17.9.38       EQUINX-SP4
+100.75.9.238    1   full  P2P      172.17.9.165      OUT-TIM-BR-toDF-VL865-lag9

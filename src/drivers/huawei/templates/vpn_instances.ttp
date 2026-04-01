@@ -1,0 +1,5 @@
+<group name="instances">
+VPN-Instance Name and ID : {{ name }}, {{ id }}
+Interface Number : {{ interface_count }}
+Interface list : {{ interfaces | ORPHRASE | default("") }}
+</group>

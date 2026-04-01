@@ -1,0 +1,35 @@
+---
+description: Async-first patterns - all device I/O must be asynchronous
+globs: src/**/*.py
+alwaysApply: false
+---
+
+# Async Patterns
+
+All device interactions must be asynchronous using `asyncio`.
+
+## Rules
+- Use `async/await` for all SSH operations
+- Use `AsyncScrapli` (scrapli async variant)
+- Use `asyncio.gather()` for parallel device operations
+- Never use blocking I/O in the hot path
+- Use `asyncio.Semaphore` for rate limiting
+
+## Examples
+
+```python
+# Parallel collection across devices
+async def collect_all(devices: list[Device]) -> list[DeviceState]:
+    tasks = [collect_device(d) for d in devices]
+    return await asyncio.gather(*tasks, return_exceptions=True)
+
+# Rate limiting per vendor
+vendor_semaphores = {
+    "huawei": asyncio.Semaphore(10),
+    "datacom": asyncio.Semaphore(20),
+}
+
+async def execute(device: Device, command: str):
+    async with vendor_semaphores[device.vendor]:
+        return await ssh_engine.run_command(device, command)
+```

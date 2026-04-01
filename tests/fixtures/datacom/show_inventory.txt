@@ -1,0 +1,442 @@
+ Chassis             : 1
+ Product model       : DM4270
+
+  Chassis/Slot       : 1/1
+   Product model     : 48XS+6CX
+   Part number       : 800.5213.53
+   Serial number     : 5125702
+   Product revision  : 53
+   PCB revision      : 4
+   Hardware version  : 0
+   Operat. temp.     : 0 - 55 Celsius degrees
+   Base MAC address  : 70:cd:91:0f:5a:ac
+
+   Interface hundred-gigabit-ethernet 1/1/1
+    MAC address      : 70:cd:91:0f:5a:dd
+    Port type        : Transceiver
+    Transceiver information
+     Presence        : Yes
+     Vendor name     : MILJET-BS       
+     Serial number   : MBSXJ5217
+     Part number     : MBS-Q28-100G-LR4
+
+   Interface hundred-gigabit-ethernet 1/1/2
+    MAC address      : 70:cd:91:0f:5a:de
+    Port type        : Transceiver
+    Transceiver information
+     Presence        : Yes
+     Vendor name     : MILJET-US       
+     Serial number   : MJC409035
+     Part number     : MJ-QSFP100G-ER4L
+
+   Interface hundred-gigabit-ethernet 1/1/3
+    MAC address      : 70:cd:91:0f:5a:df
+    Port type        : Transceiver
+    Transceiver information
+     Presence        : No
+
+   Interface hundred-gigabit-ethernet 1/1/4
+    MAC address      : 70:cd:91:0f:5a:e0
+    Port type        : Transceiver
+    Transceiver information
+     Presence        : No
+
+   Interface hundred-gigabit-ethernet 1/1/5
+    MAC address      : 70:cd:91:0f:5a:e1
+    Port type        : Transceiver
+    Transceiver information
+     Presence        : No
+
+   Interface hundred-gigabit-ethernet 1/1/6
+    MAC address      : 70:cd:91:0f:5a:e2
+    Port type        : Transceiver
+    Transceiver information
+     Presence        : No
+
+   Interface ten-gigabit-ethernet 1/1/1
+    MAC address      : 70:cd:91:0f:5a:ad
+    Port type        : Transceiver
+    Transceiver information
+     Presence        : No
+
+   Interface ten-gigabit-ethernet 1/1/2
+    MAC address      : 70:cd:91:0f:5a:ae
+    Port type        : Transceiver
+    Transceiver information
+     Presence        : Yes
+     Vendor name     : DATACOM         
+     Serial number   : FIB2111230366
+     Part number     : OP3910D
+
+   Interface ten-gigabit-ethernet 1/1/3
+    MAC address      : 70:cd:91:0f:5a:af
+    Port type        : Transceiver
+    Transceiver information
+     Presence        : Yes
+     Vendor name     : OEM             
+     Serial number   : ASTT2012076090
+     Part number     : SFP-5424L-R120D
+
+   Interface ten-gigabit-ethernet 1/1/4
+    MAC address      : 70:cd:91:0f:5a:b0
+    Port type        : Transceiver
+    Transceiver information
+     Presence        : Yes
+     Vendor name     : FINISAR CORP.   
+     Serial number   : PZA07GR
+     Part number     : FCLF8521P2BTL-A5
+
+   Interface ten-gigabit-ethernet 1/1/5
+    MAC address      : 70:cd:91:0f:5a:b1
+    Port type        : Transceiver
+    Transceiver information
+     Presence        : Yes
+     Vendor name     : OEM             
+     Serial number   : ASTF2002251858
+     Part number     : SFP+ BX20-D
+
+   Interface ten-gigabit-ethernet 1/1/6
+    MAC address      : 70:cd:91:0f:5a:b2
+    Port type        : Transceiver
+    Transceiver information
+     Presence        : Yes
+     Vendor name     : OEM             
+     Serial number   : ASTF1902190129
+     Part number     : SFP+ 10G SR
+
+   Interface ten-gigabit-ethernet 1/1/7
+    MAC address      : 70:cd:91:0f:5a:b3
+    Port type        : Transceiver
+    Transceiver information
+     Presence        : Yes
+     Vendor name     : MikroTik        
+     Serial number   : 815D036A5C29
+     Part number     : S+RJ10
+
+   Interface ten-gigabit-ethernet 1/1/8
+    MAC address      : 70:cd:91:0f:5a:b4
+    Port type        : Transceiver
+    Transceiver information
+     Presence        : Yes
+     Vendor name     : OEM             
+     Serial number   : ASTF189052237
+     Part number     : S+23LC10D
+
+   Interface ten-gigabit-ethernet 1/1/9
+    MAC address      : 70:cd:91:0f:5a:b5
+    Port type        : Transceiver
+    Transceiver information
+     Presence        : Yes
+     Vendor name     : OPTLASER        
+     Serial number   : 072301070913
+     Part number     : OPT-SBL1G20D-35
+
+   Interface ten-gigabit-ethernet 1/1/10
+    MAC address      : 70:cd:91:0f:5a:b6
+    Port type        : Transceiver
+    Transceiver information
+     Presence        : No
+
+   Interface ten-gigabit-ethernet 1/1/11
+    MAC address      : 70:cd:91:0f:5a:b7
+    Port type        : Transceiver
+    Transceiver information
+     Presence        : No
+
+   Interface ten-gigabit-ethernet 1/1/12
+    MAC address      : 70:cd:91:0f:5a:b8
+    Port type        : Transceiver
+    Transceiver information
+     Presence        : Yes
+     Vendor name     : OEM             
+     Serial number   : AST1805104230
+     Part number     : SFP+ BX60D-I
+
+   Interface ten-gigabit-ethernet 1/1/13
+    MAC address      : 70:cd:91:0f:5a:b9
+    Port type        : Transceiver
+    Transceiver information
+     Presence        : Yes
+     Vendor name     : OEM             
+     Serial number   : AST1807090517
+     Part number     : SFP-B3524L-R03D
+
+   Interface ten-gigabit-ethernet 1/1/14
+    MAC address      : 70:cd:91:0f:5a:ba
+    Port type        : Transceiver
+    Transceiver information
+     Presence        : No
+
+   Interface ten-gigabit-ethernet 1/1/15
+    MAC address      : 70:cd:91:0f:5a:bb
+    Port type        : Transceiver
+    Transceiver information
+     Presence        : Yes
+     Vendor name     : OEM             
+     Serial number   : ASTF2103100121
+     Part number     : S+32LC10D
+
+   Interface ten-gigabit-ethernet 1/1/16
+    MAC address      : 70:cd:91:0f:5a:bc
+    Port type        : Transceiver
+    Transceiver information
+     Presence        : Yes
+     Vendor name     : OEM             
+     Serial number   : ASTF1909194019
+     Part number     : S+32LC10D
+
+   Interface ten-gigabit-ethernet 1/1/17
+    MAC address      : 70:cd:91:0f:5a:bd
+    Port type        : Transceiver
+    Transceiver information
+     Presence        : No
+
+   Interface ten-gigabit-ethernet 1/1/18
+    MAC address      : 70:cd:91:0f:5a:be
+    Port type        : Transceiver
+    Transceiver information
+     Presence        : Yes
+     Vendor name     : DATACOM         
+     Serial number   : D2007300131
+     Part number     : GDP-39192-08C
+
+   Interface ten-gigabit-ethernet 1/1/19
+    MAC address      : 70:cd:91:0f:5a:bf
+    Port type        : Transceiver
+    Transceiver information
+     Presence        : Yes
+     Vendor name     : DATACOM         
+     Serial number   : D2006180307
+     Part number     : GDP-46192-08C
+
+   Interface ten-gigabit-ethernet 1/1/20
+    MAC address      : 70:cd:91:0f:5a:c0
+    Port type        : Transceiver
+    Transceiver information
+     Presence        : Yes
+     Vendor name     : DATACOM         
+     Serial number   : D2008260285
+     Part number     : GDP-48192-08C
+
+   Interface ten-gigabit-ethernet 1/1/21
+    MAC address      : 70:cd:91:0f:5a:c1
+    Port type        : Transceiver
+    Transceiver information
+     Presence        : Yes
+     Vendor name     : DATACOM         
+     Serial number   : D2007300161
+     Part number     : GDP-50192-08C
+
+   Interface ten-gigabit-ethernet 1/1/22
+    MAC address      : 70:cd:91:0f:5a:c2
+    Port type        : Transceiver
+    Transceiver information
+     Presence        : No
+
+   Interface ten-gigabit-ethernet 1/1/23
+    MAC address      : 70:cd:91:0f:5a:c3
+    Port type        : Transceiver
+    Transceiver information
+     Presence        : No
+
+   Interface ten-gigabit-ethernet 1/1/24
+    MAC address      : 70:cd:91:0f:5a:c4
+    Port type        : Transceiver
+    Transceiver information
+     Presence        : No
+
+   Interface ten-gigabit-ethernet 1/1/25
+    MAC address      : 70:cd:91:0f:5a:c5
+    Port type        : Transceiver
+    Transceiver information
+     Presence        : No
+
+   Interface ten-gigabit-ethernet 1/1/26
+    MAC address      : 70:cd:91:0f:5a:c6
+    Port type        : Transceiver
+    Transceiver information
+     Presence        : No
+
+   Interface ten-gigabit-ethernet 1/1/27
+    MAC address      : 70:cd:91:0f:5a:c7
+    Port type        : Transceiver
+    Transceiver information
+     Presence        : Yes
+     Vendor name     : DATACOM         
+     Serial number   : FIB2111230349
+     Part number     : OP3910D
+
+   Interface ten-gigabit-ethernet 1/1/28
+    MAC address      : 70:cd:91:0f:5a:c8
+    Port type        : Transceiver
+    Transceiver information
+     Presence        : No
+
+   Interface ten-gigabit-ethernet 1/1/29
+    MAC address      : 70:cd:91:0f:5a:c9
+    Port type        : Transceiver
+    Transceiver information
+     Presence        : No
+
+   Interface ten-gigabit-ethernet 1/1/30
+    MAC address      : 70:cd:91:0f:5a:ca
+    Port type        : Transceiver
+    Transceiver information
+     Presence        : No
+
+   Interface ten-gigabit-ethernet 1/1/31
+    MAC address      : 70:cd:91:0f:5a:cb
+    Port type        : Transceiver
+    Transceiver information
+     Presence        : No
+
+   Interface ten-gigabit-ethernet 1/1/32
+    MAC address      : 70:cd:91:0f:5a:cc
+    Port type        : Transceiver
+    Transceiver information
+     Presence        : No
+
+   Interface ten-gigabit-ethernet 1/1/33
+    MAC address      : 70:cd:91:0f:5a:cd
+    Port type        : Transceiver
+    Transceiver information
+     Presence        : No
+
+   Interface ten-gigabit-ethernet 1/1/34
+    MAC address      : 70:cd:91:0f:5a:ce
+    Port type        : Transceiver
+    Transceiver information
+     Presence        : No
+
+   Interface ten-gigabit-ethernet 1/1/35
+    MAC address      : 70:cd:91:0f:5a:cf
+    Port type        : Transceiver
+    Transceiver information
+     Presence        : Yes
+     Vendor name     : OEM             
+     Serial number   : ASTF2307173437
+     Part number     : SFP+ BX20-U
+
+   Interface ten-gigabit-ethernet 1/1/36
+    MAC address      : 70:cd:91:0f:5a:d0
+    Port type        : Transceiver
+    Transceiver information
+     Presence        : No
+
+   Interface ten-gigabit-ethernet 1/1/37
+    MAC address      : 70:cd:91:0f:5a:d1
+    Port type        : Transceiver
+    Transceiver information
+     Presence        : No
+
+   Interface ten-gigabit-ethernet 1/1/38
+    MAC address      : 70:cd:91:0f:5a:d2
+    Port type        : Transceiver
+    Transceiver information
+     Presence        : No
+
+   Interface ten-gigabit-ethernet 1/1/39
+    MAC address      : 70:cd:91:0f:5a:d3
+    Port type        : Transceiver
+    Transceiver information
+     Presence        : Yes
+     Vendor name     : GIGALIGHT       
+     Serial number   : D1809250090
+     Part number     : GDP-40192-08C
+
+   Interface ten-gigabit-ethernet 1/1/40
+    MAC address      : 70:cd:91:0f:5a:d4
+    Port type        : Transceiver
+    Transceiver information
+     Presence        : Yes
+     Vendor name     : GIGALIGHT       
+     Serial number   : D1708020206
+     Part number     : GDP-39192-08C
+
+   Interface ten-gigabit-ethernet 1/1/41
+    MAC address      : 70:cd:91:0f:5a:d5
+    Port type        : Transceiver
+    Transceiver information
+     Presence        : Yes
+     Vendor name     : MILJET-US       
+     Serial number   : MJSS2308239
+     Part number     : MJ-SFP10G-C33-80
+
+   Interface ten-gigabit-ethernet 1/1/42
+    MAC address      : 70:cd:91:0f:5a:d6
+    Port type        : Transceiver
+    Transceiver information
+     Presence        : Yes
+     Vendor name     : DATACOM         
+     Serial number   : D2011100009
+     Part number     : GDP-34192-08C
+
+   Interface ten-gigabit-ethernet 1/1/43
+    MAC address      : 70:cd:91:0f:5a:d7
+    Port type        : Transceiver
+    Transceiver information
+     Presence        : No
+
+   Interface ten-gigabit-ethernet 1/1/44
+    MAC address      : 70:cd:91:0f:5a:d8
+    Port type        : Transceiver
+    Transceiver information
+     Presence        : No
+
+   Interface ten-gigabit-ethernet 1/1/45
+    MAC address      : 70:cd:91:0f:5a:d9
+    Port type        : Transceiver
+    Transceiver information
+     Presence        : No
+
+   Interface ten-gigabit-ethernet 1/1/46
+    MAC address      : 70:cd:91:0f:5a:da
+    Port type        : Transceiver
+    Transceiver information
+     Presence        : No
+
+   Interface ten-gigabit-ethernet 1/1/47
+    MAC address      : 70:cd:91:0f:5a:db
+    Port type        : Transceiver
+    Transceiver information
+     Presence        : No
+
+   Interface ten-gigabit-ethernet 1/1/48
+    MAC address      : 70:cd:91:0f:5a:dc
+    Port type        : Transceiver
+    Transceiver information
+     Presence        : No
+
+  Chassis/Slot       : 1/FAN1
+   Product model     : FAN 1U-F-56
+   - This card doesn't have inventory.
+
+  Chassis/Slot       : 1/FAN2
+   Product model     : FAN 1U-F-56
+   - This card doesn't have inventory.
+
+  Chassis/Slot       : 1/FAN3
+   Product model     : FAN 1U-F-56
+   - This card doesn't have inventory.
+
+  Chassis/Slot       : 1/FAN4
+   Product model     : FAN 1U-F-56
+   - This card doesn't have inventory.
+
+  Chassis/Slot       : 1/PSU1
+   Product model     : Not supported
+   Part number       : Unknown
+   Serial number     : Unknown
+   Product revision  : Unknown
+   PCB revision      : 0
+   Hardware version  : 0
+   Operat. temp.     : 0 - 0 Celsius degrees
+
+  Chassis/Slot       : 1/PSU2
+   Product model     : PSU 400 DC-F
+   Part number       : 800.5215.52
+   Serial number     : 5029865
+   Product revision  : Unknown
+   PCB revision      : Unknown
+   Hardware version  : Unknown
+   Operat. temp.     : Unknown

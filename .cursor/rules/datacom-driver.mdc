@@ -1,0 +1,39 @@
+---
+description: Datacom DmOS driver specifics - prompts, commit model, interface names
+globs: src/drivers/datacom/**/*.py
+alwaysApply: false
+---
+
+# Datacom DmOS Driver
+
+## CLI Specifics
+- **Show prefix:** `show`
+- **Config entry:** `config terminal`
+- **Config exit:** `exit`
+- **Apply changes:** `commit` (commit-based like Junos)
+- **Dry-run:** `commit check`
+- **Rollback:** `commit confirmed <minutes>`
+- **Negation:** `no <command>`
+- **Pager disable:** `paginate false`
+- **Prompts:** `hostname#` (oper), `hostname(config)#` (config)
+- **Show in config:** `do show ...`
+
+## Interface Names
+| Type | Format | Example |
+|------|--------|---------|
+| GE | `gigabit-ethernet-{c}/{s}/{p}` | `gigabit-ethernet-1/1/1` |
+| 10GE | `ten-gigabit-ethernet-{c}/{s}/{p}` | `ten-gigabit-ethernet-1/1/1` |
+| 40GE | `forty-gigabit-ethernet-{c}/{s}/{p}` | `forty-gigabit-ethernet-1/1/1` |
+| 100GE | `hundred-gigabit-ethernet-{c}/{s}/{p}` | `hundred-gigabit-ethernet-1/1/1` |
+| LAG | `lag-{id}` | `lag-1` |
+| L3 | `l3-{name}` | `l3-vlan100` |
+| Loopback | `loopback-{id}` | `loopback-1` |
+
+## Critical Notes
+- **No `| display json`** — JSON output is NOT supported/reliable
+- **ARP** uses `show ip host-table brief` (not `show arp`)
+- Always `commit` after config changes
+- `| csv` available for some tabular outputs but prefer TTP
+
+## Key Commands Reference
+See `docs/drivers/datacom-knowledge-base.md` for full command map.

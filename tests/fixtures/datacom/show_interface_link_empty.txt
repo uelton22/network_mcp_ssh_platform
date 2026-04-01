@@ -1,0 +1,1 @@
+CHASSIS ID/SLOT ID/PORT ID   Link    Shutdown  Speed     Duplex  Disabled by     Blocked by      Parent LAG

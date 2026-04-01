@@ -1,0 +1,3 @@
+<group name="services">
+{{ vpls_group | re("\\S+") }}  {{ vpn_name | re("\\S+") }}  {{ admin }}  {{ segment_1 | ORPHRASE | default("-") }}  {{ segment_1_state | default("-") }}  {{ segment_2 | default("-") }}  {{ pw_id | default("-") }}  {{ oper | default("-") }}
+</group>

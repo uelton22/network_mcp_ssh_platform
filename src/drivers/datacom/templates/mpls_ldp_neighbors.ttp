@@ -1,0 +1,3 @@
+<group name="sessions">
+{{ ldp_id | re("\\d+\\.\\d+\\.\\d+\\.\\d+:\\d+") }}  {{ state }}  {{ nbr_type | ORPHRASE }}
+</group>

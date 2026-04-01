@@ -1,0 +1,385 @@
+Total LDP VC : 95     74 up       21 down 
+
+ *Client Interface     : Eth-Trunk5.1140
+  Administrator PW     : no
+  AC status            : up
+  VC State             : down
+  Label state          : 0
+  Token state          : 0
+  VC ID                : 1642501140
+  VC Type              : VLAN
+  session state        : up
+  Destination          : 172.16.4.250
+  link state           : down
+  
+ *Client Interface     : Eth-Trunk5.1141
+  Administrator PW     : no
+  AC status            : up
+  VC State             : up
+  Label state          : 0
+  Token state          : 0
+  VC ID                : 1642501141
+  VC Type              : VLAN
+  session state        : up
+  Destination          : 172.16.4.250
+  link state           : up
+  
+ *Client Interface     : Eth-Trunk5.1142  
+  Administrator PW     : no
+  AC status            : up
+  VC State             : up
+  Label state          : 0
+  Token state          : 0
+  VC ID                : 1292471142
+  VC Type              : VLAN
+  session state        : up
+  Destination          : 100.76.129.247
+  link state           : up
+  
+ *Client Interface     : Eth-Trunk5.1144
+  Administrator PW     : no
+  AC status            : up
+  VC State             : up
+  Label state          : 0
+  Token state          : 0
+  VC ID                : 92341144
+  VC Type              : VLAN
+  session state        : up
+  Destination          : 100.75.9.234
+  link state           : up
+  
+ *Client Interface     : Eth-Trunk5.1145  
+  Administrator PW     : no
+  AC status            : up
+  VC State             : up
+  Label state          : 0
+  Token state          : 0
+  VC ID                : 92471145
+  VC Type              : VLAN
+  session state        : up
+  Destination          : 100.75.9.247
+  link state           : up
+  
+ *Client Interface     : Eth-Trunk5.1146
+  Administrator PW     : no
+  AC status            : up
+  VC State             : up
+  Label state          : 0
+  Token state          : 0
+  VC ID                : 92381146
+  VC Type              : VLAN
+  session state        : up
+  Destination          : 100.75.9.238
+  link state           : up
+  
+ *Client Interface     : Eth-Trunk5.1161  
+  Administrator PW     : no
+  AC status            : up
+  VC State             : down
+  Label state          : 0
+  Token state          : 0
+  VC ID                : 92381161
+  VC Type              : VLAN
+  session state        : up
+  Destination          : 100.76.129.240
+  link state           : down
+  
+ *Client Interface     : Eth-Trunk5.1752
+  Administrator PW     : no
+  AC status            : up
+  VC State             : down
+  Label state          : 0
+  Token state          : 0
+  VC ID                : 792551752
+  VC Type              : VLAN
+  session state        : down
+  Destination          : 100.75.9.246
+  link state           : down
+  
+ *Client Interface     : Eth-Trunk5.1800  
+  Administrator PW     : no
+  AC status            : up
+  VC State             : down
+  Label state          : 0
+  Token state          : 0
+  VC ID                : 792551800
+  VC Type              : Ethernet
+  session state        : down
+  Destination          : 100.75.9.246
+  link state           : down
+  
+ *Client Interface     : Eth-Trunk5.1214
+  Administrator PW     : no
+  AC status            : up
+  VC State             : down
+  Label state          : 0
+  Token state          : 0
+  VC ID                : 792551214
+  VC Type              : VLAN
+  session state        : down
+  Destination          : 100.75.9.246
+  link state           : down
+  
+ *Client Interface     : Eth-Trunk5.1215  
+  Administrator PW     : no
+  AC status            : up
+  VC State             : down
+  Label state          : 0
+  Token state          : 0
+  VC ID                : 792551215
+  VC Type              : VLAN
+  session state        : down
+  Destination          : 100.75.9.246
+  link state           : down
+  
+ *Client Interface     : Eth-Trunk5.2497
+  Administrator PW     : no
+  AC status            : up
+  VC State             : up
+  Label state          : 0
+  Token state          : 0
+  VC ID                : 2497240
+  VC Type              : VLAN
+  session state        : up
+  Destination          : 100.75.9.236
+  link state           : up
+  
+ *Client Interface     : Eth-Trunk5.1012  
+  Administrator PW     : no
+  AC status            : up
+  VC State             : down
+  Label state          : 0
+  Token state          : 0
+  VC ID                : 10129255
+  VC Type              : VLAN
+  session state        : up
+  Destination          : 172.17.9.144
+  link state           : down
+  
+ *Client Interface     : Eth-Trunk5.1013
+  Administrator PW     : no
+  AC status            : up
+  VC State             : down
+  Label state          : 0
+  Token state          : 0
+  VC ID                : 10139255
+  VC Type              : VLAN
+  session state        : up
+  Destination          : 172.17.9.144
+  link state           : down
+  
+ *Client Interface     : Eth-Trunk5.1025  
+  Administrator PW     : no
+  AC status            : up
+  VC State             : up
+  Label state          : 0
+  Token state          : 0
+  VC ID                : 1792551025
+  VC Type              : VLAN
+  session state        : up
+  Destination          : 100.75.9.252
+  link state           : up
+  
+ *Client Interface     : Eth-Trunk5.1026
+  Administrator PW     : no
+  AC status            : up
+  VC State             : up
+  Label state          : 0
+  Token state          : 0
+  VC ID                : 1792551026
+  VC Type              : VLAN
+  session state        : up
+  Destination          : 100.75.9.252
+  link state           : up
+  
+ *Client Interface     : Eth-Trunk5.406   
+  Administrator PW     : no
+  AC status            : up
+  VC State             : up
+  Label state          : 0
+  Token state          : 0
+  VC ID                : 79255406
+  VC Type              : VLAN
+  session state        : up
+  Destination          : 100.75.91.253
+  link state           : up
+  
+ *Client Interface     : Eth-Trunk5.303
+  Administrator PW     : no
+  AC status            : up
+  VC State             : up
+  Label state          : 0
+  Token state          : 0
+  VC ID                : 44253303
+  VC Type              : VLAN
+  session state        : up
+  Destination          : 100.75.44.253
+  link state           : up
+  
+ *Client Interface     : Eth-Trunk5.310   
+  Administrator PW     : no
+  AC status            : up
+  VC State             : up
+  Label state          : 0
+  Token state          : 0
+  VC ID                : 25585310
+  VC Type              : VLAN
+  session state        : up
+  Destination          : 100.75.255.85
+  link state           : up
+  
+ *Client Interface     : Eth-Trunk5.315
+  Administrator PW     : no
+  AC status            : up
+  VC State             : up
+  Label state          : 0
+  Token state          : 0
+  VC ID                : 9255315
+  VC Type              : VLAN
+  session state        : up
+  Destination          : 100.75.9.236
+  link state           : up
+  
+ *Client Interface     : Eth-Trunk5.319   
+  Administrator PW     : no
+  AC status            : up
+  VC State             : up
+  Label state          : 0
+  Token state          : 0
+  VC ID                : 9255319
+  VC Type              : VLAN
+  session state        : up
+  Destination          : 100.75.34.255
+  link state           : up
+  
+ *Client Interface     : Eth-Trunk5.325
+  Administrator PW     : no
+  AC status            : up
+  VC State             : up
+  Label state          : 0
+  Token state          : 0
+  VC ID                : 9255325
+  VC Type              : VLAN
+  session state        : up
+  Destination          : 100.76.169.252
+  link state           : up
+  
+ *Client Interface     : Eth-Trunk5.332   
+  Administrator PW     : no
+  AC status            : up
+  VC State             : up
+  Label state          : 0
+  Token state          : 0
+  VC ID                : 9255332
+  VC Type              : VLAN
+  session state        : up
+  Destination          : 100.75.4.253
+  link state           : up
+  
+ *Client Interface     : Eth-Trunk5.339
+  Administrator PW     : no
+  AC status            : up
+  VC State             : up
+  Label state          : 0
+  Token state          : 0
+  VC ID                : 9255339
+  VC Type              : VLAN
+  session state        : up
+  Destination          : 100.75.44.251
+  link state           : up
+  
+ *Client Interface     : Eth-Trunk5.340   
+  Administrator PW     : no
+  AC status            : up
+  VC State             : up
+  Label state          : 0
+  Token state          : 0
+  VC ID                : 9255340
+  VC Type              : VLAN
+  session state        : up
+  Destination          : 100.75.204.241
+  link state           : up
+  
+ *Client Interface     : Eth-Trunk5.320
+  Administrator PW     : no
+  AC status            : up
+  VC State             : up
+  Label state          : 0
+  Token state          : 0
+  VC ID                : 9255320
+  VC Type              : VLAN
+  session state        : up
+  Destination          : 100.75.9.254
+  link state           : up
+  
+ *Client Interface     : Eth-Trunk5.326   
+  Administrator PW     : no
+  AC status            : up
+  VC State             : up
+  Label state          : 0
+  Token state          : 0
+  VC ID                : 9255326
+  VC Type              : VLAN
+  session state        : up
+  Destination          : 100.75.9.254
+  link state           : up
+  
+ *Client Interface     : Eth-Trunk5.344
+  Administrator PW     : no
+  AC status            : up
+  VC State             : up
+  Label state          : 0
+  Token state          : 0
+  VC ID                : 9255344
+  VC Type              : VLAN
+  session state        : up
+  Destination          : 172.16.4.250
+  link state           : up
+  
+ *Client Interface     : Eth-Trunk5.347   
+  Administrator PW     : no
+  AC status            : up
+  VC State             : up
+  Label state          : 0
+  Token state          : 0
+  VC ID                : 9255347
+  VC Type              : VLAN
+  session state        : up
+  Destination          : 172.17.9.224
+  link state           : up
+  
+ *Client Interface     : Eth-Trunk5.349
+  Administrator PW     : no
+  AC status            : up
+  VC State             : up
+  Label state          : 0
+  Token state          : 0
+  VC ID                : 9255349
+  VC Type              : VLAN
+  session state        : up
+  Destination          : 100.75.9.244
+  link state           : up
+  
+ *Client Interface     : Eth-Trunk5.350   
+  Administrator PW     : no
+  AC status            : up
+  VC State             : up
+  Label state          : 0
+  Token state          : 0
+  VC ID                : 9255350
+  VC Type              : VLAN
+  session state        : up
+  Destination          : 100.75.44.251
+  link state           : up
+  
+ *Client Interface     : Eth-Trunk5.351
+  Administrator PW     : no
+  AC status            : up
+  VC State             : up
+  Label state          : 0
+  Token state          : 0
+  VC ID                : 9255351
+  VC Type              : VLAN
+  session state        : up
+  Destination          : 100.75.9.244
+  link state           : up

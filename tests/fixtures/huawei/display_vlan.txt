@@ -1,0 +1,75 @@
+The total number of VLANs is: 23
+--------------------------------------------------------------------------------
+U: Up;         D: Down;         TG: Tagged;         UT: Untagged;
+MP: Vlan-mapping;               ST: Vlan-stacking;
+#: ProtocolTransparent-vlan;    *: Management-vlan;
+--------------------------------------------------------------------------------
+
+VID  Type    Ports                                                          
+--------------------------------------------------------------------------------
+1    common  UT:100GE3/0/5(D)   100GE3/0/6(D)   100GE3/0/7(D)   100GE3/0/13(D)  
+                100GE3/0/14(D)  100GE3/0/17(U)  100GE3/0/18(D)  100GE3/0/19(D)  
+                100GE3/0/20(D)  100GE3/0/22(D)  100GE4/0/8(D)   100GE4/0/9(D)   
+                100GE4/0/16(D)  100GE4/0/19(D)  100GE4/0/20(D)  100GE4/0/21(D)  
+                XGE2/0/1(D)     XGE2/0/2(D)     XGE2/0/7(D)     XGE2/0/8(D)     
+                XGE2/0/9(D)     XGE2/0/10(D)    XGE2/0/11(D)    XGE2/0/12(D)    
+                XGE2/0/13(D)    XGE2/0/14(D)    XGE2/0/15(D)    XGE2/0/16(D)    
+                XGE2/0/17(D)    XGE2/0/18(D)    XGE2/0/19(D)    XGE2/0/20(D)    
+                XGE2/0/21(D)    XGE2/0/22(D)    XGE2/0/23(D)    XGE2/0/24(D)    
+                XGE2/0/25(D)    XGE2/0/26(D)    XGE2/0/27(D)    XGE2/0/28(D)    
+                XGE2/0/29(D)    XGE2/0/30(D)    XGE2/0/31(D)    XGE2/0/32(D)    
+                XGE2/0/33(D)    XGE2/0/34(D)    XGE2/0/35(D)    XGE2/0/36(D)    
+                XGE2/0/37(D)    XGE2/0/38(D)    XGE2/0/39(D)    XGE2/0/40(D)    
+                XGE2/0/41(D)    XGE2/0/42(D)    XGE2/0/43(D)    XGE2/0/44(U)    
+                XGE2/0/45(U)    XGE2/0/46(U)    XGE2/0/47(D)                    
+123  common  TG:Eth-Trunk4(U)   Eth-Trunk50(U)                                  
+300  common  UT:Eth-Trunk31(U)                                                  
+             TG:Eth-Trunk99(U)                                                  
+419  common  TG:Eth-Trunk29(U)  Eth-Trunk99(U)                                  
+666  common  TG:Eth-Trunk29(U)                                                  
+701  common  TG:Eth-Trunk6(U)                                                   
+788  common  TG:XGE2/0/0(U)     Eth-Trunk99(U)                                  
+789  common  TG:XGE2/0/0(U)                                                     
+812  common  TG:Eth-Trunk11(U)                                                  
+814  common  TG:Eth-Trunk16(U)                                                  
+855  common  
+858  common  TG:Eth-Trunk99(U)  Eth-Trunk36(U)                                  
+862  common  TG:Eth-Trunk32(U)                                                  
+863  common  TG:Eth-Trunk4(U)                                                   
+888  common  TG:Eth-Trunk50(U)                                                  
+907  common  TG:Eth-Trunk3(D)                                                   
+910  common  TG:Eth-Trunk35(U)                                                  
+1105 common  TG:Eth-Trunk99(U)                                                  
+1419 common  TG:Eth-Trunk29(U)  Eth-Trunk99(U)                                  
+2419 common  TG:Eth-Trunk29(U)  Eth-Trunk99(U)                                  
+3091 common  UT:Eth-Trunk20(U)                                                  
+             TG:Eth-Trunk99(U)                                                  
+3098 common  UT:Eth-Trunk30(U)                                                  
+             TG:Eth-Trunk99(U)                                                  
+4020 common  TG:Eth-Trunk29(U)                                                  
+
+VID  Status  Property      MAC-LRN Statistics Description      
+--------------------------------------------------------------------------------
+1    enable  default       enable  disable    VLAN 0001                         
+123  enable  default       enable  disable    VLAN 0123                         
+300  enable  default       enable  disable    VLAN 0300                         
+419  enable  default       enable  disable    WAN-BGP--A10-AS55510              
+666  enable  default       enable  disable    VLAN 0666                         
+701  enable  default       enable  disable    VLAN 0701                         
+788  enable  default       enable  disable    VLAN 0788                         
+789  enable  default       enable  disable    VLAN 0789                         
+812  enable  default       enable  disable    VLAN 0812                         
+814  enable  default       enable  disable    VLAN 0814                         
+855  enable  default       enable  disable    VLAN 0855                         
+858  enable  default       enable  disable    VLAN 0858                         
+862  enable  default       enable  disable    VLAN 0862                         
+863  enable  default       enable  disable    VLAN 0863                         
+888  enable  default       enable  disable    VLAN 0888                         
+907  enable  default       enable  disable    VLAN 0907                         
+910  enable  default       enable  disable    VLAN 0910                         
+1105 enable  default       enable  disable    VLAN 1105                         
+1419 enable  default       enable  disable    VLAN 1419                         
+2419 enable  default       enable  disable    VLAN 2419                         
+3091 enable  default       enable  disable    VLAN 3091                         
+3098 enable  default       enable  disable    VLAN 3098                         
+4020 enable  default       enable  disable    VLAN 4020

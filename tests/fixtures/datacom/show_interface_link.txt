@@ -1,0 +1,67 @@
+Ten Gigabit Ethernet Interfaces:
+CHASSIS                                                                                  
+ID/SLOT                                                                                  
+ID/PORT                                 Disabled  Blocked  Parent                        
+ID       Link  Shutdown  Speed  Duplex  by        by       LAG     Description           
+-----------------------------------------------------------------------------------------
+1/1/1    Down  false     -      -       -         -        -                             
+1/1/2    Up    false     10G    full    -         -        -       CIR54342-TRANSP-V...  
+1/1/3    Up    false     1G     full    -         -        -       ALDEIA-URUBU-BRAN...  
+1/1/4    Up    false     1G     full    -         -        -       ESCRITORIO-CFS        
+1/1/5    Up    false     10G    full    -         -        -       OUT-FORT-INT-CIDA...  
+1/1/6    Up    false     10G    full    -         -        -       OUT-BORDA-CFS-MK      
+1/1/7    Up    false     10G    full    -         -        -       BORDA-CONFRESA-eth1   
+1/1/8    Up    false     10G    full    -         -        -       OUT-OLT2-3-8-POP-...  
+1/1/9    Up    false     1G     full    -         -        -       CIR54919-ARQUEIRO...  
+1/1/10   Down  false     -      -       -         -        -       TIM-CONFRESA-VL40...  
+1/1/11   Down  false     -      -       -         -        -       MGMT-OLT6-CFS-VL2...  
+1/1/12   Up    false     10G    full    -         -        -       PAN-VL850-ten12       
+1/1/13   Up    false     1G     full    -         -        -       OUT-SWT-VOIP-ALVO...  
+1/1/14   Down  false     -      -       -         -        -                             
+1/1/15   Up    false     10G    full    -         -        -       TRASP-AGILI-4370-p1   
+1/1/16   Up    false     10G    full    -         -        -       CIR-58491-TIM-CON...  
+1/1/17   Down  true      -      -       -         -        -                             
+1/1/18   Up    false     10G    full    -         -        lag-4   JACARE-VL859-lag-4    
+1/1/19   Up    false     10G    full    -         -        lag-4   JACARE-VL859-lag-4    
+1/1/20   Up    false     10G    full    -         -        lag-4   JACARE-VL859-lag-4    
+1/1/21   Up    false     10G    full    -         -        lag-4   JACARE-VL859-lag-4    
+1/1/22   Down  false     -      -       -         -        -       MGMT-OLT1-CFS-VL1...  
+1/1/23   Down  true      -      -       -         -        -                             
+1/1/24   Down  false     -      -       -         -        -       MGMT-OLT4-CFS-VL1...  
+1/1/25   Down  true      -      -       -         -        -                             
+1/1/26   Down  true      -      -       -         -        -                             
+1/1/27   Up    false     10G    full    -         -        -       TRANSP-VIVO-QUERE...  
+1/1/28   Down  true      -      -       -         -        -                             
+1/1/29   Down  true      -      -       -         -        -                             
+1/1/30   Down  true      -      -       -         -        -                             
+1/1/31   Down  true      -      -       -         -        -                             
+1/1/32   Down  true      -      -       -         -        -                             
+1/1/33   Down  true      -      -       -         -        -                             
+1/1/34   Down  true      -      -       -         -        -                             
+1/1/35   Down  true      -      -       -         -        -       CIR-57429-TRANSP-...  
+1/1/36   Down  true      -      -       -         -        -                             
+1/1/37   Down  true      -      -       -         -        -                             
+1/1/38   Down  true      -      -       -         -        -                             
+1/1/39   Up    false     10G    full    -         -        lag-2   CBN-VL815-lag-2       
+1/1/40   Up    false     10G    full    -         -        lag-2   CBN-VL815-lag-2       
+1/1/41   Down  false     -      -       -         -        lag-2   CBN-VL815-lag-2       
+1/1/42   Up    false     10G    full    -         -        lag-2   CBN-VL815-lag-2       
+1/1/43   Down  true      -      -       -         -        lag-2   CBN-VL815-lag-2       
+1/1/44   Down  true      -      -       -         -        lag-2   CBN-VL815-lag-2       
+1/1/45   Down  true      -      -       -         -        lag-2   CBN-VL815-lag-2       
+1/1/46   Down  true      -      -       -         -        lag-2   CBN-VL815-lag-2       
+1/1/47   Down  true      -      -       -         -        lag-2   CBN-VL815-lag-2       
+1/1/48   Down  true      -      -       -         -        lag-2   CBN-VL815-lag-2       
+
+Hundred Gigabit Ethernet Interfaces:
+CHASSIS                                                                                  
+ID/SLOT                                                                                  
+ID/PORT                                 Disabled  Blocked  Parent                        
+ID       Link  Shutdown  Speed  Duplex  by        by       LAG     Description           
+-----------------------------------------------------------------------------------------
+1/1/1    Up    false     100G   full    -         -        lag-32  SWT3-CFS-VL803-la...  
+1/1/2    Up    false     100G   full    -         -        lag-1   CANTA-GALO-VL814-...  
+1/1/3    Down  false     -      -       -         -        lag-32  SWT3-CFS-VL803-la...  
+1/1/4    Down  true      -      -       -         -        -                             
+1/1/5    Down  true      -      -       -         -        -                             
+1/1/6    Down  true      -      -       -         -        -                             

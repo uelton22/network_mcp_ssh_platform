@@ -1,0 +1,3 @@
+<group name="entries" method="table">
+{{ interface }}  {{ mac_address }}  {{ vlan_id | to_int }}  {{ type }}
+</group>

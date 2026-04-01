@@ -1,0 +1,4 @@
+<group name="vlans">
+vlan {{ vlan_id | re("\\d+") | to_int }}
+name {{ name | ORPHRASE | default("") }}
+</group>

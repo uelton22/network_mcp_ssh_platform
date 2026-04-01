@@ -1,0 +1,30 @@
+---
+description: Vendor abstraction boundary - no vendor-specific logic outside drivers
+alwaysApply: true
+---
+
+# Vendor Abstraction
+
+No vendor-specific logic may exist outside `src/drivers/` and `src/discovery/`.
+
+## Rules
+- MCP tools, workflows, models, and SSH engine are vendor-agnostic
+- All vendor behavior is encapsulated in driver implementations
+- New vendor support is added exclusively by creating a new driver module + discovery fingerprints
+- Never reference `display` or `show` commands outside driver `commands.py`
+- Use `get_driver_for_device(device, vendor)` — vendor is always optional
+- Vendor detection fingerprints live exclusively in `src/discovery/fingerprint_db.py`
+
+## Example
+
+```python
+# WRONG — vendor obrigatório
+async def get_interfaces(device: str, vendor: str):
+    driver = get_driver(vendor)
+    return await driver.get_interfaces()
+
+# CORRECT — vendor opcional, auto-detect
+async def get_interfaces(device: str, vendor: str | None = None):
+    driver = await get_driver_for_device(device, vendor)
+    return await driver.get_interfaces()
+```

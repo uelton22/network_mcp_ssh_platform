@@ -1,0 +1,3 @@
+<group name="routes">
+{{ flags | re("[*>idsh ]*") }} {{ prefix | re("[\d.]+/\d+") }} {{ next_hop | IP }} {{ med }} {{ local_pref }} {{ pref_val }} {{ path | re(".*") }}
+</group>

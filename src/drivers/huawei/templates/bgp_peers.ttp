@@ -1,0 +1,3 @@
+<group name="peers" method="table">
+{{ peer_address | IP }}  {{ version | to_int }}  {{ remote_as | to_int }}  {{ msg_rcvd | to_int }}  {{ msg_sent | to_int }}  {{ out_q | to_int }}  {{ uptime }}  {{ state }}  {{ prefixes_received }}
+</group>

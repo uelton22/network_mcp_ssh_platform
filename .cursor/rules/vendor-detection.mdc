@@ -1,0 +1,68 @@
+---
+description: Vendor auto-detection architecture - two SSH layers, socket-first approach
+globs: src/discovery/**/*.py
+alwaysApply: false
+---
+
+# Vendor Auto-Detection
+
+O sistema possui **duas camadas SSH separadas**:
+- **Discovery Layer** (socket + AsyncSSH) → detectar vendor sem driver
+- **Automation Layer** (Scrapli) → executar comandos com driver
+
+## Regras
+
+### Pipeline de Detecção (ordem obrigatória)
+1. **Cache/Inventory** (~0ms) — sempre verificar cache Redis primeiro
+2. **SSH Banner via Socket** (~50-200ms) — socket TCP puro, sem auth, sem login
+3. **SSH Login + Prompt** (~1-3s) — AsyncSSH genérico, analisar prompt
+4. **Command Fingerprint** (~3-5s) — executar `display version` / `show version`
+
+### Socket Primeiro — Sempre
+- Stage 1 (banner) é **sempre** executado antes dos estágios com login
+- Não usar AsyncSSH se o banner já identificou o vendor
+- Socket puro = sem dependência de driver, sem credenciais
+
+### Cache Obrigatório
+- Todo vendor detectado DEVE ser cacheado em Redis
+- Key: `vendor:{device_ip}`
+- TTL: 24h (configurável via env)
+- Invalidação manual via `detect_device_vendor(force=True)`
+
+### Módulo Discovery — Isolado
+```
+src/discovery/
+├── vendor_resolver.py       # Orquestrador (resolve_vendor)
+├── banner_detector.py       # Stage 1: Socket
+├── prompt_detector.py       # Stage 2: AsyncSSH prompt
+├── command_detector.py      # Stage 3: Command fingerprint
+├── fingerprint_db.py        # Base de fingerprints
+└── vendor_cache.py          # Redis cache
+```
+
+### Fingerprint Database
+- Manter fingerprints em `fingerprint_db.py`
+- Banner fingerprints: `HUAWEI`, `DCNOS`, `DmOS`, `Datacom`
+- Prompt fingerprints: `<hostname>` (Huawei), `hostname#` (Datacom)
+- Sempre case-insensitive
+
+### Parâmetro vendor nas MCP Tools
+- `vendor` é **sempre opcional** em todas as MCP tools
+- Se não fornecido → auto-detect via `VendorResolver`
+- Se fornecido → usar diretamente, sem detecção
+
+## Exemplo
+
+```python
+# CORRETO — vendor opcional
+@server.tool()
+async def get_interfaces(device: str, vendor: str | None = None):
+    resolved = await vendor_resolver.resolve(device, vendor)
+    driver = get_driver(resolved)
+    return await driver.get_interfaces()
+
+# ERRADO — vendor obrigatório
+@server.tool()
+async def get_interfaces(device: str, vendor: str):
+    ...
+```

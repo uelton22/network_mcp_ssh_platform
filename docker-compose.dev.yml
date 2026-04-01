@@ -1,0 +1,22 @@
+# ============================================================
+# Network Digital Twin Platform — Docker Compose (Development)
+# ============================================================
+# Override para desenvolvimento com hot-reload e debug
+#
+# Uso: docker compose -f docker-compose.yml -f docker-compose.dev.yml up -d
+# ============================================================
+
+services:
+  app:
+    build:
+      target: runtime
+    volumes:
+      - ./src:/app/src
+      - ./tests:/app/tests
+      - ./pyproject.toml:/app/pyproject.toml
+    environment:
+      - LOG_LEVEL=DEBUG
+      - PYTHONDONTWRITEBYTECODE=0
+    command: >
+      bash -c "pip install -e '.[dev]' && python -m src.mcp_server.server"
+    user: root

@@ -1,0 +1,33 @@
+# ============================================================
+# Network Digital Twin Platform — .dockerignore
+# ============================================================
+
+.git
+.gitignore
+.github
+.cursor
+.claude
+.venv
+.vscode
+.idea
+.pytest_cache
+.mypy_cache
+.ruff_cache
+.coverage
+.DS_Store
+.env
+.env.*
+!.env.example
+
+*.pdf
+*.md
+!README.md
+
+docs/
+network_mcp_platform.egg-info/
+htmlcov/
+logs/
+*.log
+
+docker-compose*.yml
+Dockerfile

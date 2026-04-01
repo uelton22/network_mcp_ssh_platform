@@ -1,0 +1,12 @@
+
+ Status codes: * - Dynamic
+
+ BGP local router ID : 172.16.4.250
+ Local AS number : 61621
+ Total number of peers : 2                Peers in established state : 2
+ Total number of dynamic peers : 0
+
+  Peer            V          AS  MsgRcvd  MsgSent  OutQ  Up/Down       State PrefRcv
+
+  172.16.4.38     4       61621  2412411  2389439     0 1994h41m Established      12
+  172.17.9.162    4       61621    35373    35047     0 0029h14m Established       0

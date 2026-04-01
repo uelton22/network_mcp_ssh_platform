@@ -1,0 +1,3 @@
+<group name="instances" method="table">
+{{ vrf_name }}  {{ interface_name | ORPHRASE }}  {{ logical_interface | ORPHRASE }}  {{ address }}  {{ type }}  {{ state }}
+</group>

@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "network-digital-twin": {
+      "url": "http://localhost:8010/sse"
+    }
+  }
+}

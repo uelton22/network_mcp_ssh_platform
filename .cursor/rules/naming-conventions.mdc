@@ -1,0 +1,32 @@
+---
+description: Naming conventions for files, classes, functions, and project artifacts
+alwaysApply: true
+---
+
+# Naming Conventions
+
+| Element | Convention | Example |
+|---------|-----------|---------|
+| Python files | `snake_case` | `connection_manager.py` |
+| Classes | `PascalCase` | `ConnectionManager` |
+| Functions | `snake_case` | `get_interfaces()` |
+| Constants | `UPPER_SNAKE` | `MAX_RETRIES` |
+| MCP Tools | `snake_case` | `get_ospf_neighbors` |
+| TTP Templates | `command_name.ttp` | `display_interface_brief.ttp` |
+| Test fixtures | `command_output.txt` | `display_interface_brief.txt` |
+| Config templates | `resource.j2` | `interface.j2` |
+| Pydantic models | `PascalCase` | `OSPFNeighbor` |
+
+## Commit Messages
+
+```
+<type>(<scope>): <description>
+
+Types: feat, fix, refactor, test, docs, chore
+Scopes: driver, parser, ssh, mcp, model, workflow, cache, core
+```
+
+Examples:
+- `feat(driver): add Huawei VPLS support`
+- `fix(parser): handle empty OSPF neighbor table`
+- `test(parser): add TTP tests for Datacom LAG`

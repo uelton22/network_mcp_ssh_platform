@@ -1,0 +1,3 @@
+<group name="neighbors">
+{{ neighbor_id | re("\\d+\\.\\d+\\.\\d+\\.\\d+") }}  {{ priority | to_int }}  {{ state }}  {{ if_state }}  {{ interface_address | re("\\d+\\.\\d+\\.\\d+\\.\\d+") }}  {{ interface_name | ORPHRASE }}
+</group>

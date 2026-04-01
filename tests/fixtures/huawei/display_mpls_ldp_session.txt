@@ -1,0 +1,59 @@
+
+ LDP Session(s) in Public Network
+ Codes: LAM(Label Advertisement Mode), SsnAge Unit(DDDD:HH:MM)
+ A '*' before a session means the session is being deleted.
+ ------------------------------------------------------------------------------
+ PeerID             Status      LAM  SsnRole  SsnAge      KASent/Rcv
+ ------------------------------------------------------------------------------
+ 172.16.204.250:0   Operational DU   Passive  0038:05:32  254087/495365
+ 100.76.99.250:0    Operational DU   Active   0045:13:15  302749/590244
+ 100.75.9.224:0     Operational DU   Active   0045:13:16  302753/590247
+ 172.17.254.225:0   Operational DU   Passive  0031:12:21  209454/408348
+ 172.16.240.241:0   Operational DU   Passive  0014:10:59  83277/83277
+ 100.76.114.252:0   Operational DU   Active   0015:15:39  104029/202814
+ 100.76.129.240:0   Operational DU   Active   0012:00:49  79981/155931
+ 100.75.9.234:0     Operational DU   Active   0042:09:32  281782/549364
+ 100.76.4.240:0     Operational DU   Active   0116:07:31  669966/669966
+ 100.75.9.236:0     Operational DU   Active   0042:09:29  244200/244200
+ 100.75.9.238:0     Operational DU   Active   0045:13:16  302754/590250
+ 100.75.4.243:0     Operational DU   Active   0000:22:21  6194/12075
+ 100.76.129.247:0   Operational DU   Active   0045:13:15  302749/590242
+ 100.76.129.248:0   Operational DU   Active   0045:13:15  262382/262382
+ 100.76.129.250:0   Operational DU   Active   0045:13:15  262381/262381
+ 100.76.4.249:0     Operational DU   Active   0045:13:13  302741/590223
+ 100.75.9.247:0     Operational DU   Active   0045:13:16  302754/590250
+ 100.76.129.254:0   Operational DU   Active   0045:13:15  302749/590244
+ 100.75.4.253:0     Operational DU   Active   0001:05:29  8170/15927
+ 100.76.129.255:0   Operational DU   Active   0045:13:15  302749/590234
+ 100.76.4.253:0     Operational DU   Active   0045:13:15  302749/590237
+ 100.76.4.255:0     Operational DU   Active   0045:13:15  302749/590225
+ 100.75.9.252:0     Operational DU   Active   0042:09:03  281646/549097
+ 100.75.9.254:0     Operational DU   Active   0045:13:16  302752/590240
+ 100.75.14.253:0    Operational DU   Active   0001:05:30  8170/15927
+ 100.75.14.255:0    Operational DU   Active   0045:13:15  302749/590244
+ 100.75.24.250:0    Operational DU   Active   0045:13:15  302751/590253
+ 172.17.9.252:0     Operational DU   Passive  0042:09:31  281776/549351
+ 172.17.9.253:0     Operational DU   Passive  0001:05:29  8168/15924
+ 100.76.149.255:0   Operational DU   Active   0045:13:15  302749/590245
+ 172.17.9.255:0     Operational DU   Passive  0054:05:25  312342/312342
+ 100.75.24.255:0    Operational DU   Active   0045:13:15  302749/590246
+ 100.76.24.255:0    Operational DU   Active   0021:16:57  144268/281266
+ 172.17.14.255:0    Operational DU   Passive  0014:18:02  98041/191139
+ 100.76.29.255:0    Operational DU   Active   0045:13:15  302750/590245
+ 100.76.169.248:0   Operational DU   Active   0021:04:34  140837/274577
+ 100.75.39.254:0    Operational DU   Active   0045:13:15  302750/590244
+ 100.76.169.254:0   Operational DU   Active   0021:04:31  140823/274551
+ 100.76.169.255:0   Operational DU   Active   0021:03:58  140668/274249
+ 100.76.44.255:0    Operational DU   Active   0017:13:59  101279/101279
+ 172.17.167.254:0   Operational DU   Passive  0031:05:08  179794/179794
+ 172.16.169.255:0   Operational DU   Passive  0045:11:18  302209/589186
+ 100.76.189.250:0   Operational DU   Active   0001:04:38  7930/15459
+ 100.75.69.246:0    Operational DU   Active   0026:11:32  152531/152531
+ 100.75.204.241:0   Operational DU   Active   0045:13:15  302751/590246
+ 100.76.189.255:0   Operational DU   Active   0011:20:38  68316/68316
+ 100.76.194.253:0   Operational DU   Active   0023:08:26  155198/302574
+ 100.76.194.255:0   Operational DU   Active   0023:08:09  134439/134439
+ 100.75.204.253:0   Operational DU   Active   0002:02:34  12137/12137
+ 172.16.194.255:0   Operational DU   Passive  0020:18:10  119563/119563
+ ------------------------------------------------------------------------------
+ TOTAL: 50 session(s) Found.

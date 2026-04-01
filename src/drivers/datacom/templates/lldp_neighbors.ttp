@@ -1,0 +1,6 @@
+<group name="neighbors">
+lldp neighbors {{ local_interface | ORPHRASE }}
+chassis-id {{ chassis_id }}
+system-name {{ system_name | ORPHRASE }}
+port-id {{ remote_interface | ORPHRASE }}
+</group>

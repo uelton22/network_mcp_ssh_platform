@@ -1,0 +1,3 @@
+<group name="interfaces" method="table">
+{{ name | re("\\S+") }}  {{ physical_status }}  {{ protocol_status }}  {{ in_util }}  {{ out_util }}  {{ in_bandwidth }}  {{ out_bandwidth }}
+</group>

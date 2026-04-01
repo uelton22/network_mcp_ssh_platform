@@ -1,0 +1,48 @@
+---
+description: SSH Engine patterns - connection pooling, rate limiting, retry, anti-lock, two SSH layers
+globs: src/ssh_engine/**/*.py, src/discovery/**/*.py
+alwaysApply: false
+---
+
+# SSH Engine Patterns
+
+## Duas Camadas SSH
+| Camada | Biblioteca | Propósito |
+|--------|-----------|-----------|
+| **Discovery** | socket + AsyncSSH | Detectar vendor (sem driver) |
+| **Automation** | Scrapli (async) | Executar comandos (com driver) |
+
+Nunca usar Scrapli para discovery. Nunca usar AsyncSSH para automação.
+
+## Connection Pool
+- Max 2 connections per device, TTL 60s, idle timeout 30s
+- LRU eviction when pool is full
+- Always reuse existing connections
+
+## Rate Limiting
+```python
+vendor_semaphores = {
+    "huawei": asyncio.Semaphore(10),    # Max 10 concurrent
+    "datacom": asyncio.Semaphore(20),   # Max 20 concurrent
+}
+device_semaphore = asyncio.Semaphore(2)  # Max 2 per device
+```
+
+## Session Init (per vendor)
+| Vendor | Command | Purpose |
+|--------|---------|---------|
+| Huawei | `screen-length 0 temporary` | Disable pager |
+| Datacom | `paginate false` | Disable pager |
+
+## Retry Strategy
+- SSH Connection Lost: 3 retries, exponential backoff (1s, 3s, 10s)
+- Command Timeout: 2 retries, linear (5s, 10s)
+- Use `tenacity` library
+
+## Anti-Lock Prompts
+| Vendor | Pattern | Response |
+|--------|---------|----------|
+| Huawei | `Continue? [Y/N]:` | `Y` |
+| Huawei | `---- More ----` | space |
+| Datacom | `Proceed? [no,yes]` | `yes` |
+| Datacom | `--More--` | space |

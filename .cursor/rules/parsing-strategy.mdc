@@ -1,0 +1,34 @@
+---
+description: Parsing strategy - TTP primary, no JSON for Datacom, TDD required
+globs: "src/drivers/**/*.py,src/parsers/**/*.py"
+alwaysApply: false
+---
+
+# Parsing Strategy
+
+## Priority Order
+1. **TTP templates** — Primary for both Huawei and Datacom
+2. **TextFSM** — Fallback only
+3. **Raw text** — Last resort, always log a warning
+
+## Critical Rules
+- **Never use `| display json` for Datacom** — it breaks with large outputs
+- Every TTP template must have corresponding tests with real CLI fixtures
+- All parsed data must be validated through Pydantic models
+- Templates stored in `src/drivers/<vendor>/templates/<command>.ttp`
+
+## Parsing Flow
+
+```python
+def parse(command: str, output: str, vendor: str) -> dict:
+    template_path = get_ttp_template(vendor, command)
+    if template_path:
+        return parse_with_ttp(output, template_path)
+
+    textfsm_path = get_textfsm_template(vendor, command)
+    if textfsm_path:
+        return parse_with_textfsm(output, textfsm_path)
+
+    logger.warning(f"No parser for {vendor}/{command}")
+    return {"raw_output": output}
+```

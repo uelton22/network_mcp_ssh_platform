@@ -1,0 +1,3 @@
+<group name="utilization">
+{{ interface_name | re("[\w\-]+\d+/\d+/\d+") }}  {{ l1_rx }}  {{ l1_tx }}  {{ l2_rx }}  {{ l2_tx }}
+</group>

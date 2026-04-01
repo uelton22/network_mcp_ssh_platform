@@ -1,0 +1,32 @@
+---
+description: Core project context - Network Digital Twin Platform overview and tech stack
+alwaysApply: true
+---
+
+# Network Digital Twin Platform
+
+Enterprise-grade network automation platform for ISP/Telecom environments.
+
+## Tech Stack
+- **Language:** Python 3.12+
+- **Runtime:** Docker (exclusivo — nunca instalar local)
+- **SSH:** Scrapli (async)
+- **Parsing:** TTP (primary), TextFSM (fallback)
+- **Config Templates:** Jinja2
+- **Models:** Pydantic v2
+- **Cache/Queue:** Redis (container)
+- **Protocol:** MCP (Model Context Protocol)
+- **Testing:** pytest + pytest-asyncio (via Docker)
+
+## Supported Vendors
+- **Huawei VRP** — `display` commands, `system-view` config, `screen-length 0 temporary`
+- **Datacom DmOS** — `show` commands, `config terminal`, `commit`-based, `paginate false`
+
+## Key Docs
+- Architecture: `docs/architecture/system-architecture.md`
+- SSH Engine: `docs/architecture/ssh-engine.md`
+- Drivers: `docs/architecture/vendor-drivers.md`
+- Digital Twin: `docs/network-model/digital-twin-model.md`
+- MCP Tools: `docs/architecture/mcp-tools.md`
+- Huawei commands: `docs/drivers/huawei-knowledge-base.md`
+- Datacom commands: `docs/drivers/datacom-knowledge-base.md`

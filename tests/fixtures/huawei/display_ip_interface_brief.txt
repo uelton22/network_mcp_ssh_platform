@@ -1,0 +1,52 @@
+*down: administratively down
+!down: FIB overload down
+^down: standby
+(l): loopback
+(s): spoofing
+(d): Dampening Suppressed
+(E): E-Trunk down
+The number of interface that is UP in Physical is 34
+The number of interface that is DOWN in Physical is 5
+The number of interface that is UP in Protocol is 28
+The number of interface that is DOWN in Protocol is 11
+
+Interface                         IP Address/Mask      Physical   Protocol  
+Eth-Trunk29.328                   unassigned           up         down      
+Eth-Trunk33                       177.23.254.145/31    up         up        
+Eth-Trunk34.66                    unassigned           up         down      
+Eth-Trunk34.666                   unassigned           up         down      
+Eth-Trunk34.777                   100.76.4.205/30      up         up        
+Eth-Trunk36.441                   172.16.4.37/30       up         up        
+Eth-Trunk36.442                   172.16.4.41/30       up         up        
+Eth-Trunk36.443                   172.16.4.45/30       up         up        
+Eth-Trunk36.810                   172.17.10.41/30      up         up        
+Eth-Trunk36.818                   172.16.9.57/29       up         up        
+Eth-Trunk99.439                   unassigned           *down      down      
+Eth-Trunk99.853                   172.16.4.5/30        up         up        
+Eth-Trunk99.1002                  172.16.30.9/30       up         up        
+Eth-Trunk99.1008                  172.16.30.2/30       up         up        
+Eth-Trunk99.1408                  172.16.30.6/30       up         up        
+Eth-Trunk109.3302                 100.76.240.5/30      *down      down      
+Ethernet0/0/0                     unassigned           up         down      
+LoopBack0                         172.16.4.250/32      up         up(s)     
+LoopBack20                        198.18.255.255/32    up         up(s)     
+LoopBack308                       unassigned           up         up(s)     
+LoopBack408                       198.18.255.3/32      up         up(s)     
+NULL0                             unassigned           up         up(s)     
+Tunnel425                         172.16.4.250/32      up         up        
+Tunnel4250                        172.16.4.250/32      up         up        
+Virtual-Ethernet2/0/100           unassigned           up         down      
+Virtual-Ethernet2/0/420           unassigned           up         down      
+Virtual-Ethernet2/0/420.420       192.168.168.1/30     up         up        
+Vlanif123                         10.21.22.1/29        up         up        
+Vlanif701                         100.76.4.13/30       up         up        
+Vlanif702                         unassigned           down       down      
+Vlanif812                         100.76.24.9/30       up         up        
+Vlanif814                         100.76.4.41/30       up         up        
+Vlanif855                         172.16.4.25/30       down       down      
+Vlanif862                         100.76.4.6/30        up         up        
+Vlanif863                         100.76.4.97/30       up         up        
+Vlanif888                         172.16.204.25/30     up         up        
+Vlanif907                         100.75.4.78/30       down       down      
+Vlanif910                         172.16.4.29/30       up         up        
+Vlanif4020                        100.76.4.101/30      up         up        

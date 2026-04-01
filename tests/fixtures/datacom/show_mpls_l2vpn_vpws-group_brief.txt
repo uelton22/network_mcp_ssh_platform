@@ -1,0 +1,100 @@
+                                                               Oper                                     Oper                                                 Redundancy  Redundancy  
+VPWS-Group                    VPN-Name                         State  Segment-1                         State  Segment-2       Pw-ID       Oper State        Role        State       
+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+16.4.250-HYPER-CORE-STDA      PBR-OSPF-V2-JUNIPER-STDA-CFS     down                                            172.16.4.250    164250451   down              -           -           
+4.249-STA-TEREZINHA           TRANSP-COREGO-ONCA-URU-BRA-899   up     ten-gigabit-ethernet-1/1/3.899    up     100.76.4.249    4249899     up                -           -           
+                              TRANSP-MOTA-TELECOM-VL3849       up     ten-gigabit-ethernet-1/1/3.3849   up     100.76.4.249    642493849   up                -           -           
+4.255-CORE-STDA               PPPOE-TESTE-PM                   down   ten-gigabit-ethernet-1/1/24.1898  down   100.76.4.255    1898125     dormant           -           -           
+4.255-STDA                    17997RURALBRASIL-CFS-213         down   ten-gigabit-ethernet-1/1/22.213   down   100.76.4.255    64255213    dormant           -           -           
+                              46685AMAGGI-610                  down   ten-gigabit-ethernet-1/1/22.610   down   100.76.4.255    64255610    dormant           -           -           
+                              AGREX-CFS-OLT6-606               down   ten-gigabit-ethernet-1/1/11.606   down   100.76.4.255    64255606    up                -           -           
+                              AGRICOLA-ALVORDA-602             down   ten-gigabit-ethernet-1/1/22.602   down   100.76.4.255    64255602    dormant           -           -           
+                              BRINKS-SEGURANCA-605             up     ten-gigabit-ethernet-1/1/8.605    up     100.76.4.255    64255605    up                -           -           
+                              CLI-LOUIS-DRAYFUS-LDC-OLT8-601   down   ten-gigabit-ethernet-1/1/23.601   down   100.76.4.255    64255601    dormant           -           -           
+                              TESTE-HOTSPOT-CFS-OLT7           down   ten-gigabit-ethernet-1/1/1.556    down   172.16.4.250    640556      up                -           -           
+5.14.252-LEM-2                GERENCIA-RB-CAIO-VL-777          down   ten-gigabit-ethernet-1/1/6.778    up     100.75.14.252   777666      dormant           -           -           
+5.30.0-DIVI                   TRANS-FORTE267284-5.34.255-4015  up     ten-gigabit-ethernet-1/1/5.4015   up     100.75.34.255   5304015     up                -           -           
+                              TRANS-FORTE267284-5.34.255-4017  up     ten-gigabit-ethernet-1/1/5.4017   up     100.75.34.255   5304017     up                -           -           
+5.9.254-SWT2-PSO                                                                                                                                                                     
+54.254-CFS-SUCUPIRA           TRANSP-SUCUPIRA-BORDA-CFS        up     ten-gigabit-ethernet-1/1/6.703    up     100.76.54.254   129255703   up                -           -           
+6.0-STDA-PPPOE-BRAS-STDA-CFS  PPPOE-CLI-RIOBRANCO-XINGU        down   ten-gigabit-ethernet-1/1/11.1415  down   100.76.4.255    42551415    up                -           -           
+6.0.0-STDA-FXO-CFS            MGMT-ONUS-CFS-500                up     ten-gigabit-ethernet-1/1/8.500    up     100.76.4.255    6129500     up                -           -           
+                              WAN-FXO-LINE-CFS330              down   ten-gigabit-ethernet-1/1/24.330   down   100.76.4.255    129255330   dormant           -           -           
+6.0.0-STDA-JUNOS              IBGP-BRAS-CFS-MK-VL411-1         down   ten-gigabit-ethernet-1/1/6.411    up     172.16.4.250    164250411   dormant           -           -           
+6.0.0-STDA-OSPF-JUNIPER       PBR-OSPF-V2-JUNIPER-STDA-CFS     down   ten-gigabit-ethernet-1/1/6.451    up     100.76.4.250    4250451     lower-layer-down  -           -           
+6.0.0-STDA-OSPF-V6            OSPF-V6-BRAS-CFS-MK-1            down   ten-gigabit-ethernet-1/1/6.3509   up     172.16.4.250    1642503509  dormant           -           -           
+6.0.0-STDA-PPPOE-BRAS-STDA    CLI-BD-URUBU-BRANCO-1414         down   ten-gigabit-ethernet-1/1/11.1414  down   100.76.4.255    1291414     up                -           -           
+                              CLI-BD-URUBU-BRANCO-749          up     ten-gigabit-ethernet-1/1/3.749    up     100.76.4.255    129749      up                -           -           
+                              OLT1-CFS-PONS-1401               down   ten-gigabit-ethernet-1/1/22.1401  down   100.76.129.247  1291401     dormant           -           -           
+                              OLT1-CFS-PONS-1402               up     ten-gigabit-ethernet-1/1/8.1402   up     100.76.129.247  1291402     up                -           -           
+                              OLT1-PON1_9-CFS                  down   ten-gigabit-ethernet-1/1/11.110   down   100.76.4.255    129110      up                -           -           
+                              OLT1-PON2_10-CFS                 down   ten-gigabit-ethernet-1/1/11.111   down   100.76.4.255    129111      up                -           -           
+                              OLT1-PON3_11-CFS                 down   ten-gigabit-ethernet-1/1/11.112   down   100.76.4.255    129112      up                -           -           
+                              OLT1-PON4_12-CFS                 down   ten-gigabit-ethernet-1/1/11.113   down   100.76.4.255    129113      up                -           -           
+                              OLT11-CFS-PONS-1411              down   ten-gigabit-ethernet-1/1/11.1411  down   100.76.4.255    1291411     up                -           -           
+                              OLT3-CFS-PONS-1403               up     ten-gigabit-ethernet-1/1/8.1403   up     100.76.129.247  1291403     up                -           -           
+                              OLT4-CFS-PON6-554-JAKSON         down   ten-gigabit-ethernet-1/1/24.554   down   100.76.4.255    129554      dormant           -           -           
+                              OLT4-CFS-PONS-1404               down   ten-gigabit-ethernet-1/1/24.1404  down   100.76.129.247  1291404     dormant           -           -           
+                              OLT6-CFS-PONS-1406               down   ten-gigabit-ethernet-1/1/11.1406  down   100.76.129.247  1291406     dormant           -           -           
+                              OLT7-CFS-PONS-1407               down   ten-gigabit-ethernet-1/1/23.1407  down   100.76.129.247  1291407     up                -           -           
+                              OLT8-CFS-PONS-1408               up     ten-gigabit-ethernet-1/1/8.1408   up     100.76.129.247  1291408     up                -           -           
+                              OLT8-CFS-VLAN2000                down   ten-gigabit-ethernet-1/1/8.2000   up     100.76.4.255    42552000    dormant           -           -           
+                              OLT9-CFS-PONS-1409               down   ten-gigabit-ethernet-1/1/23.1409  down   100.76.129.247  1291409     up                -           -           
+                              PPPOE-ALDEIA-STA-LAURA           up     ten-gigabit-ethernet-1/1/3.4079   up     100.76.4.255    1291413     up                -           -           
+6.125-CFS-PAN                 6517GAZIN-IND-COM604             down   ten-gigabit-ethernet-1/1/7.604    up     100.76.154.255  154255604   dormant           -           -           
+                              7SETE-SECADORCFS-PAN503          up     ten-gigabit-ethernet-1/1/7.503    up     100.76.154.255  154255503   up                -           -           
+6.129-FONTOURA                OUT-OSPF-PTP-CFS-JAMANTA         up     ten-gigabit-ethernet-1/1/6.2504   up     100.76.129.250  1292504     up                -           -           
+6.129.240-SWT-BOA             CLI-DISEI-CFS-BOA-VL390          down   ten-gigabit-ethernet-1/1/22.390   down   100.76.129.240  129255390   dormant           -           -           
+6.129.247-SWT3-CFS            49869-PPPOE-CASA-JAKSON          down   ten-gigabit-ethernet-1/1/24.1665  down   100.76.129.248  1291665     dormant           -           -           
+                              HOTSPORT-XINGUTEC-VL1001         down   ten-gigabit-ethernet-1/1/1.1001   down   100.76.129.247  62551001    dormant           -           -           
+                              TESTE-CE-MX                      up     ten-gigabit-ethernet-1/1/8.1444   up     100.76.129.247  1291444     up                -           -           
+6.129.248-SWT2                CAMERAS-NOC                      down   ten-gigabit-ethernet-1/1/6.615    up     100.76.129.248  129615      failed            -           -           
+                              TRANS-NETW-OLT1-VLAN77           down   ten-gigabit-ethernet-1/1/22.65    down   100.76.129.248  624877      failed            -           -           
+                              TRANS-NETW-OLT1-VLAN78           down   ten-gigabit-ethernet-1/1/22.60    down   100.76.129.248  624878      failed            -           -           
+                              TRANS-NETW-OLT1-VLAN80           down   ten-gigabit-ethernet-1/1/23.60    down   100.76.129.248  624880      up                -           -           
+                              TRANS-NETW-OLT1-VLAN81           down   ten-gigabit-ethernet-1/1/24.65    down   100.76.129.248  624881      failed            -           -           
+                              TRANS-NETW-OLT2-3-8-VLAN73       up     ten-gigabit-ethernet-1/1/8.65     up     100.76.129.248  624873      up                -           -           
+                              TRANS-NETW-OLT2-3-8-VLAN74       up     ten-gigabit-ethernet-1/1/8.60     up     100.76.129.248  624874      up                -           -           
+                              TRANS-NETW-OLT4-VLAN82           down   ten-gigabit-ethernet-1/1/24.60    down   100.76.129.248  624882      failed            -           -           
+                              TRANS-NETW-OLT6-4-9-1-VLAN75     down   ten-gigabit-ethernet-1/1/11.65    down   100.76.129.248  624875      dormant           -           -           
+                              TRANS-NETW-OLT6-4-9-1-VLAN76     down   ten-gigabit-ethernet-1/1/11.60    down   100.76.129.248  624876      up                -           -           
+                              TRANS-NETW-OLT7-VLAN71           down   ten-gigabit-ethernet-1/1/1.65     down   100.76.129.248  624871      up                -           -           
+                              TRANS-NETW-OLT7-VLAN72           down   ten-gigabit-ethernet-1/1/1.60     down   100.76.129.248  624872      up                -           -           
+                              TRANS-NETW-OLT9-VLAN79           down   ten-gigabit-ethernet-1/1/23.65    down   100.76.129.248  624879      up                -           -           
+                              TRANS-NETWL-TECPAR-50            down   ten-gigabit-ethernet-1/1/11.50    down   100.76.129.248  12924850    dormant           -           -           
+6.129.248-SWT2-CFS            BUNGE-ST-ANTONIO-XINGU-7         down   ten-gigabit-ethernet-1/1/6.7      up     100.76.129.248  1292552     dormant           -           -           
+                              TESTE-NOC-BACANDA                down   ten-gigabit-ethernet-1/1/6.4082   up     100.76.129.248  292554082   failed            -           -           
+6.129.248-SWT26730-CFS        MGMT-4100-DTC                    down   ten-gigabit-ethernet-1/1/6.4023   up     100.76.129.248  1294023     failed            -           -           
+                              TESTE-BANDA-JAKSON               up     ten-gigabit-ethernet-1/1/6.3019   up     100.76.129.248  292553019   up                -           -           
+6.129.249-JACARE-VALENT       TRANSP-AGILI-CFS-4081            up     ten-gigabit-ethernet-1/1/15.4081  up     100.76.129.248  61294081    up                -           -           
+                              TRANSP-AGILI-CFS-4082            up     ten-gigabit-ethernet-1/1/15.4082  up     100.76.129.249  1292554082  up                -           -           
+6.129.250-FONTOURA            VL-DADOS-NATIVA-SED-SEC-1469     down   ten-gigabit-ethernet-1/1/6.1469   up     100.76.129.248  1292481469  dormant           -           -           
+6.164.255-BAIANOS             CIR56821-brasiltecpar-BAIANOS    down   ten-gigabit-ethernet-1/1/6.837    down   100.76.164.255  129255837   down              -           -           
+                              CIR6910-VITERRA-SA-GLENCORE      down   ten-gigabit-ethernet-1/1/6.696    up     100.76.164.255  129255696   dormant           -           -           
+                              CIR7491-AMAGGI-EXP-PON8-BAIANOS  down   ten-gigabit-ethernet-1/1/6.695    up     100.76.164.255  129255695   dormant           -           -           
+                              PON6-1999RURAL-BRASIL-BAIANOS    down   ten-gigabit-ethernet-1/1/6.693    up     100.76.164.255  129255693   dormant           -           -           
+                              PON8-BAIANOS14690ROMEU-FROELICH  down   ten-gigabit-ethernet-1/1/6.698    up     100.76.164.255  129255698   dormant           -           -           
+6.169.250-SWT-BJA             TESTE-LDP                        down   ten-gigabit-ethernet-1/1/7.250    up     100.76.169.250  6169250     dormant           -           -           
+6.169.255-SWT-ARNO            OLT-ARNO-GPON-FAZ-JULIANA-1476   down   ten-gigabit-ethernet-1/1/6.1476   up     100.76.169.255  1292551476  dormant           -           -           
+6.185.0-QUERC                 PEE-NETW-CON-6.189.255-3108      down   ten-gigabit-ethernet-1/1/7.3108   down   100.76.189.255  61853108    down              -           -           
+6.189.247-SWT-CANARANA        RB-SITEL                         down   ten-gigabit-ethernet-1/1/6.777    up     100.76.189.247  2472557     dormant           -           -           
+6.189.255-QUERENCIA           CIR51918-HELP-ATIVA-CFS-QRC      down   ten-gigabit-ethernet-1/1/35.1080  down   100.76.189.255  61291080    up                -           -           
+6.4.245-SUPERCORE-2-STDA                                                                                                                                                             
+6.4.250-SWT-SUPERCORE-STDA                                                                                                                                                           
+6.4.255-STDA                  CIR-35553zootecltda              down   ten-gigabit-ethernet-1/1/11.603   down   100.76.4.255    64255603    dormant           -           -           
+                              PPPOE-POP-URUBU-BRANCO           up     ten-gigabit-ethernet-1/1/3.660    up     100.76.4.255    6255660     up                -           -           
+6.4.255-STDA-CAM              CAMERAS-ESCRIT-CONFRESA3418      up     ten-gigabit-ethernet-1/1/13.3418  up     100.76.4.255    61293418    up                -           -           
+                              TESTE-V6-QG-NOC-CFS-VL4089       down   ten-gigabit-ethernet-1/1/11.4088  down   100.76.4.255    642554089   up                -           -           
+6.44.255-CIDINT-PSOFT         PEDRO-SOFT-CIDADE-INTER          down   ten-gigabit-ethernet-1/1/5.380    up     100.76.44.255   255380      dormant           -           -           
+                              TRANSP-PEDRO-SOF-402             up     ten-gigabit-ethernet-1/1/5.402    up     100.76.44.255   44255402    up                -           -           
+                              TRANSP-PEDRO-VL404-Ten-5         up     ten-gigabit-ethernet-1/1/8.404    up     100.76.44.255   404129255   up                -           -           
+6.54-SUCUPIRA                                                                                                                                                                        
+6.75.2-SWT-MGM-OLT-FIBERHOME  MGT-OLT-ALDEIA-URUBU             up     ten-gigabit-ethernet-1/1/3.56     up     100.76.4.255    7675256     up                -           -           
+9.34-SITELBRA-PWM             CIR60639-SITELBRA-PMW            up     ten-gigabit-ethernet-1/1/8        up     172.17.9.34     79234       up                -           -           
+BORDA-CFS-MK                                                                                                                                                                         
+CLI-POTOK-1025                                                                                                                                                                       
+PPPOE-ESC-CFS                 PPPOE-ESCRITORIO-CONFRESA        up     ten-gigabit-ethernet-1/1/4        up     100.76.129.247  2551243     up                -           -           
+PPPOE-NOC-CFS                 PPPO-NOC-CFS                     down   ten-gigabit-ethernet-1/1/24.3444  down   100.76.4.255    2553444     dormant           -           -           
+TESTE.BACP                    teste-neigbhor                   down   ten-gigabit-ethernet-1/1/17.678   down   100.76.44.255   44255678    dormant           -           -           
+TRANSP-VIVO                   VIVO-PALMAS                      up     ten-gigabit-ethernet-1/1/2        up     100.75.9.248    6129255     up                -           -           
+                              VIVO-QUERENCIA                   up     ten-gigabit-ethernet-1/1/27       up     100.76.189.249  6189249     up                -           -           

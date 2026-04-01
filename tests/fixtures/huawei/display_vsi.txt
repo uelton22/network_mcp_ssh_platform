@@ -1,0 +1,26 @@
+Total VSI number is 21, 18 is up, 3 is down, 21 is LDP mode, 0 is BGP mode, 0 is BGPAD mode, 0 is mixed mode, 0 is unspecified mode
+--------------------------------------------------------------------------
+Vsi                             Mem    PW    Mac       Encap     Mtu   Vsi     
+Name                            Disc   Type  Learn     Type      Value State   
+--------------------------------------------------------------------------
+MGMT-REDE-RADIUS55              static ldp   unqualify vlan      9198  up      
+WMWARE-REDE-MAQUINAS-3310       --     ldp   unqualify vlan      9198  up      
+MGMT-OLT6-STDA                  static ldp   unqualify vlan      9198  up      
+GRAYLOG-CGNAT-VL421             static ldp   unqualify vlan      9198  up      
+VRRP-CGNAT-VL422                static ldp   unqualify vlan      9198  down    
+VMOTION-CLUSTER-CISCO-2103      static ldp   unqualify vlan      9198  up      
+HX-CLUSTER-CISCO-MGMT-3505      static ldp   unqualify vlan      9198  up      
+WMWARE-REDE-MAQUINAS-3502       static ldp   unqualify vlan      9198  up      
+WMWARE-REDE-MAQUINAS-3501       static ldp   unqualify vlan      9198  up      
+HX-CLUSTER-CISCO-3500           static ldp   unqualify vlan      9198  up      
+WANGUARD-SERVER-FLOW-BGPS       static ldp   unqualify vlan      9198  up      
+VRRP-CGNAT-CLUSTER-HA-A10       static ldp   unqualify vlan      9198  up      
+aVCs-VRRP-FLUT-CLUST-A10        static ldp   unqualify vlan      9198  up      
+VRRP-CLUSTER-A10-INST2          static ldp   unqualify vlan      9198  up      
+HOTSPOT-STDA                    static ldp   unqualify vlan      9198  up      
+HOTSPOT-STDA-CFS                static ldp   unqualify vlan      9198  up      
+HOTSPOT-CDT                     --     ldp   unqualify vlan      9198  down    
+VM-PROXY-GROUP-ZABBIX555        static ldp   unqualify vlan      9198  up      
+CLUSTER-CISCO-3600-31           static ldp   unqualify vlan      9198  up      
+GRAYLOG-STDA-QRNC               static ldp   unqualify vlan      9198  up      
+qualquer-coisa                  static ldp   unqualify vlan      1500  down 

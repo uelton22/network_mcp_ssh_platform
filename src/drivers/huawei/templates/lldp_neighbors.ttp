@@ -1,0 +1,3 @@
+<group name="neighbors" method="table">
+{{ local_interface }}  {{ remote_device }}  {{ remote_interface }}  {{ exptime }}
+</group>

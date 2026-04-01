@@ -1,0 +1,3 @@
+<group name="lsps" method="table">
+{{ prefix }}/{{ mask }}  {{ upstream_lsr }}  {{ in_label }}  {{ downstream_lsr }}  {{ out_label }}  {{ state }}
+</group>

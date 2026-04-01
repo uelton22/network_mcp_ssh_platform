@@ -1,0 +1,3 @@
+<group name="routes">
+{{ protocol | ORPHRASE }} {{ destination | re("\\d+\\.\\d+\\.\\d+\\.\\d+") }}/{{ mask }} {{ next_hop | re("\\d+\\.\\d+\\.\\d+\\.\\d+") }} {{ age }} {{ ad | to_int }} {{ metric | to_int }} {{ interface | ORPHRASE }}
+</group>

@@ -1,0 +1,3 @@
+<group name="lags" method="table">
+{{ lag_id | re("\\d+") | to_int }}  {{ state }}  {{ mode }}  {{ snmp_ifindex }}  {{ description | ORPHRASE | default("") }}
+</group>

@@ -1,0 +1,17 @@
+
+State codes: down - no link up; up - at least 1 member up;
+             MC-LAG standby - inactive due to MC-LAG standby role;
+
+LAG                  SNMP                                      
+ID   State  Mode     ifIndex   Description                     
+---------------------------------------------------------------
+1    up     active   83886081  OUT-PTT-SP                      
+3    up     passive  83886083  PNI-META                        
+4    down   passive  83886084  PNI-GOOGLE                      
+5    up     passive  83886085  PNI-GOOGLE2                     
+6    up     passive  83886086  NE8K                            
+7    up     passive  83886087  PNI-GOOGLE-22989862             
+8    up     passive  83886088  LACP-EQUINX.SP4-MEGA-013429925  
+9    up     active   83886089  OUT-TIM-BR-toDF-VL865-lag9      
+10   up     passive  83886090  ELETROLET-6750-VL812            
+20   down   passive  83886100  HYPER-CORE-VL884

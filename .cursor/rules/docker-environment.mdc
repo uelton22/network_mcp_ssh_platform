@@ -1,0 +1,46 @@
+---
+description: Docker is the only runtime environment - never install dependencies locally
+alwaysApply: true
+---
+
+# Docker Environment
+
+O projeto roda **exclusivamente em Docker**. Nenhuma dependência é instalada localmente.
+
+## Regras
+- Nunca usar `pip install` local — sempre via Docker
+- Nunca rodar `python` local — sempre via `docker compose run` ou `docker compose exec`
+- Testes rodam dentro do container: `docker compose run --rm app pytest`
+- Lint roda dentro do container: `docker compose run --rm app ruff check src/`
+
+## Comandos Essenciais
+
+```bash
+# Iniciar
+docker compose up -d
+
+# Testes
+docker compose run --rm app pytest -v
+
+# Shell
+docker compose exec app bash
+
+# Logs
+docker compose logs -f app
+
+# Rebuild
+docker compose build --no-cache
+```
+
+## Dev Mode (hot-reload)
+
+```bash
+docker compose -f docker-compose.yml -f docker-compose.dev.yml up -d
+```
+
+## Arquivos Docker
+- `Dockerfile` — Multi-stage build (builder + runtime)
+- `docker-compose.yml` — Stack completa (app + redis)
+- `docker-compose.dev.yml` — Override para desenvolvimento
+- `.env` — Variáveis de ambiente (não commitar)
+- `.env.example` — Template de variáveis

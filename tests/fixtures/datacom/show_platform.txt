@@ -1,0 +1,10 @@
+Chassis/Slot  Product model      Role     Status        Firmware version
+------------  -----------------  -------  ------------  ----------------------
+1             DM4270             -        -             Not available
+1/1           48XS+6CX           Active   Ready         11.4.0-024-1-g9fd43bed90
+1/FAN1        FAN 1U-F-56        None     Ready         Not available
+1/FAN2        FAN 1U-F-56        None     Ready         Not available
+1/FAN3        FAN 1U-F-56        None     Ready         Not available
+1/FAN4        FAN 1U-F-56        None     Ready         Not available
+1/PSU1        Not supported      None     Blocked       Unknown
+1/PSU2        PSU 400 DC-F       None     Ready         Not available

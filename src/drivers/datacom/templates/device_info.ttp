@@ -1,0 +1,3 @@
+<group name="device_info">
+{{ chassis_slot | re("\\d[\\d/A-Za-z]*") }}  {{ model }}  {{ role }}  {{ status }}  {{ firmware_version | ORPHRASE }}
+</group>

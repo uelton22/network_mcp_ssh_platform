@@ -1,0 +1,36 @@
+---
+description: Configuration safety rules for write operations on network devices
+globs: "src/drivers/**/*.py,src/mcp_server/tools/config_tools.py"
+alwaysApply: false
+---
+
+# Configuration Safety
+
+All configuration operations must be safe by default.
+
+## Rules
+- Config changes require explicit parameters — no implicit modifications
+- **Datacom:** Always `commit` after changes. Support `commit check` for dry-run
+- **Huawei:** `save` only when explicitly requested by caller
+- Dry-run mode must be supported where the vendor allows it
+- Audit logging for all write operations
+- Never auto-confirm destructive prompts — only safe prompts
+
+## Config Pipeline
+
+```
+1. Load Jinja2 template for vendor
+2. Render with parameters
+3. Validate (commit check / syntax review)
+4. Enter config mode
+5. Send config lines
+6. Commit/Save
+7. Read-back verification
+8. Return result
+```
+
+## Config Mode Entry/Exit
+| Vendor | Enter | Exit | Apply |
+|--------|-------|------|-------|
+| Huawei | `system-view` | `return` | `save` (user view) |
+| Datacom | `config terminal` | `exit` | `commit` |

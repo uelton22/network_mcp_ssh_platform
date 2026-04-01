@@ -1,0 +1,24 @@
+<group name="chassis">
+Chassis : {{ chassis_id }}
+Product model : {{ chassis_model | ORPHRASE }}
+</group>
+
+<group name="modules">
+Chassis/Slot : {{ slot }}
+Product model : {{ model | ORPHRASE }}
+Part number : {{ part_number | ORPHRASE }}
+Serial number : {{ serial_number }}
+Base MAC address : {{ base_mac }}
+Operat. temp. : {{ temp_range | ORPHRASE }}
+</group>
+
+<group name="transceivers">
+Interface {{ iface_type | re("[\w-]+") }} {{ iface_id | re("\d+/\d+/\d+") }}
+MAC address : {{ mac_address }}
+Port type : {{ port_type | ORPHRASE }}
+Transceiver information
+Presence : {{ presence }}
+Vendor name : {{ vendor_name | ORPHRASE }}
+Serial number : {{ serial_number }}
+Part number : {{ part_number | ORPHRASE }}
+</group>

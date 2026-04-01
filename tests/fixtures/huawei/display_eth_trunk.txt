@@ -1,0 +1,307 @@
+Eth-Trunk34's state information is:
+WorkingMode: NORMAL         Hash arithmetic: According to ENHANCED            
+Least Active-linknumber: 1  Max Bandwidth-affected-linknumber: 8              
+Operate status: up          Number Of Up Port In Trunk: 1                     
+--------------------------------------------------------------------------------
+PortName                      Status      Weight 
+100GE3/0/0                    Up          1      
+  
+Eth-Trunk6's state information is:
+Local:
+LAG ID: 6                   WorkingMode: LACP                                 
+Preempt Delay: Disabled     Hash arithmetic: According to ENHANCED            
+System Priority: 32768      System ID: c45e-5c94-2300                         
+Least Active-linknumber: 1  Max Active-linknumber: 8                          
+Operate status: up          Number Of Up Port In Trunk: 2                     
+--------------------------------------------------------------------------------
+ActorPortName          Status   PortType PortPri PortNo PortKey PortState Weight
+100GE4/0/23            Selected 100GE    32768   3      1617    00111100  1     
+100GE4/0/22            Selected 100GE    32768   5      1617    00111100  1     
+
+Partner:
+--------------------------------------------------------------------------------
+ActorPortName          SysPri   SystemID        PortPri PortNo PortKey PortState
+100GE4/0/23            32768    c45e-5c94-1a00  32768   9      1617    10111100
+100GE4/0/22            32768    c45e-5c94-1a00  32768   10     1617    10111100
+    
+Eth-Trunk30's state information is:
+Local:
+LAG ID: 30                  WorkingMode: LACP                                 
+Preempt Delay: Disabled     Hash arithmetic: According to ENHANCED            
+System Priority: 32768      System ID: c45e-5c94-2300                         
+Least Active-linknumber: 1  Max Active-linknumber: 8                          
+Operate status: up          Number Of Up Port In Trunk: 1                     
+--------------------------------------------------------------------------------
+ActorPortName          Status   PortType PortPri PortNo PortKey PortState Weight
+100GE3/0/10            Selected 100GE    32768   7      7761    10111100  1     
+
+Partner:
+--------------------------------------------------------------------------------
+ActorPortName          SysPri   SystemID        PortPri PortNo PortKey PortState
+100GE3/0/10            32768    0007-4364-8980  32768   9      2415    10111100
+    
+Eth-Trunk3's state information is:
+Local:
+LAG ID: 3                   WorkingMode: LACP                                 
+Preempt Delay Time: 30      Hash arithmetic: According to ENHANCED            
+System Priority: 32768      System ID: c45e-5c94-2300                         
+Least Active-linknumber: 1  Max Active-linknumber: 8                          
+Operate status: down        Number Of Up Port In Trunk: 0                     
+--------------------------------------------------------------------------------
+ActorPortName          Status   PortType PortPri PortNo PortKey PortState Weight
+100GE4/0/0             Unselect 100GE    100     6      849     10100010  1     
+100GE4/0/1             Unselect 100GE    100     9      849     10100010  1     
+100GE4/0/2             Unselect 100GE    100     2      849     10100010  1     
+100GE4/0/3             Unselect 100GE    100     33     849     10100010  1     
+
+Partner:
+--------------------------------------------------------------------------------
+ActorPortName          SysPri   SystemID        PortPri PortNo PortKey PortState
+100GE4/0/0             0        0000-0000-0000  0       0      0       10100011
+100GE4/0/1             0        0000-0000-0000  0       0      0       10100011
+100GE4/0/2             0        0000-0000-0000  0       0      0       10100011
+100GE4/0/3             0        0000-0000-0000  0       0      0       10100011
+    
+Eth-Trunk11's state information is:
+Local:
+LAG ID: 11                  WorkingMode: LACP                                 
+Preempt Delay: Disabled     Hash arithmetic: According to ENHANCED            
+System Priority: 32768      System ID: c45e-5c94-2300                         
+Least Active-linknumber: 1  Max Active-linknumber: 8                          
+Operate status: up          Number Of Up Port In Trunk: 1                     
+--------------------------------------------------------------------------------
+ActorPortName          Status   PortType PortPri PortNo PortKey PortState Weight
+100GE3/0/23            Selected 100GE    32768   12     2897    10111100  1     
+
+Partner:
+--------------------------------------------------------------------------------
+ActorPortName          SysPri   SystemID        PortPri PortNo PortKey PortState
+100GE3/0/23            32768    70cd-9164-a221  32768   27     3       10111100
+    
+Eth-Trunk16's state information is:
+Local:
+LAG ID: 16                  WorkingMode: LACP                                 
+Preempt Delay: Disabled     Hash arithmetic: According to ENHANCED            
+System Priority: 32768      System ID: c45e-5c94-2300                         
+Least Active-linknumber: 1  Max Active-linknumber: 8                          
+Operate status: up          Number Of Up Port In Trunk: 1                     
+--------------------------------------------------------------------------------
+ActorPortName          Status   PortType PortPri PortNo PortKey PortState Weight
+100GE3/0/21            Selected 100GE    32768   13     4177    10111100  1     
+
+Partner:
+--------------------------------------------------------------------------------
+ActorPortName          SysPri   SystemID        PortPri PortNo PortKey PortState
+100GE3/0/21            32768    70cd-9128-9499  32768   27     1       10111100
+    
+Eth-Trunk4's state information is:
+Local:
+LAG ID: 4                   WorkingMode: LACP                                 
+Preempt Delay: Disabled     Hash arithmetic: According to ENHANCED            
+System Priority: 32768      System ID: c45e-5c94-2300                         
+Least Active-linknumber: 1  Max Active-linknumber: 8                          
+Operate status: up          Number Of Up Port In Trunk: 1                     
+--------------------------------------------------------------------------------
+ActorPortName          Status   PortType PortPri PortNo PortKey PortState Weight
+100GE3/0/9             Selected 40GE     32768   14     1185    10111100  1     
+
+Partner:
+--------------------------------------------------------------------------------
+ActorPortName          SysPri   SystemID        PortPri PortNo PortKey PortState
+100GE3/0/9             32768    3458-4034-7e80  32768   9      417     10111100
+    
+Eth-Trunk31's state information is:
+Local:
+LAG ID: 31                  WorkingMode: LACP                                 
+Preempt Delay: Disabled     Hash arithmetic: According to ENHANCED            
+System Priority: 32768      System ID: c45e-5c94-2300                         
+Least Active-linknumber: 1  Max Active-linknumber: 8                          
+Operate status: up          Number Of Up Port In Trunk: 1                     
+--------------------------------------------------------------------------------
+ActorPortName          Status   PortType PortPri PortNo PortKey PortState Weight
+100GE3/0/8             Selected 100GE    32768   15     8017    10111100  1     
+
+Partner:
+--------------------------------------------------------------------------------
+ActorPortName          SysPri   SystemID        PortPri PortNo PortKey PortState
+100GE3/0/8             32768    985d-8277-4be1  32768   37     1       10111100
+    
+Eth-Trunk20's state information is:
+Local:
+LAG ID: 20                  WorkingMode: LACP                                 
+Preempt Delay: Disabled     Hash arithmetic: According to ENHANCED            
+System Priority: 32768      System ID: c45e-5c94-2300                         
+Least Active-linknumber: 1  Max Active-linknumber: 8                          
+Operate status: up          Number Of Up Port In Trunk: 2                     
+--------------------------------------------------------------------------------
+ActorPortName          Status   PortType PortPri PortNo PortKey PortState Weight
+XGigabitEthernet2/0/3  Selected 10GE     32768   17     5185    10111100  1     
+XGigabitEthernet2/0/4  Selected 10GE     32768   18     5185    10111100  1     
+
+Partner:
+--------------------------------------------------------------------------------
+ActorPortName          SysPri   SystemID        PortPri PortNo PortKey PortState
+XGigabitEthernet2/0/3  32768    ac1f-6b73-9614  32768   2      210     10111100
+XGigabitEthernet2/0/4  32768    ac1f-6b73-9614  32768   1      210     10111100
+    
+Eth-Trunk32's state information is:
+Local:
+LAG ID: 32                  WorkingMode: LACP                                 
+Preempt Delay: Disabled     Hash arithmetic: According to ENHANCED            
+System Priority: 32768      System ID: c45e-5c94-2300                         
+Least Active-linknumber: 1  Max Active-linknumber: 8                          
+Operate status: up          Number Of Up Port In Trunk: 2                     
+--------------------------------------------------------------------------------
+ActorPortName          Status   PortType PortPri PortNo PortKey PortState Weight
+100GE3/0/15            Selected 100GE    32768   20     8273    10111100  1     
+100GE3/0/16            Selected 100GE    32768   21     8273    10111100  1     
+
+Partner:
+--------------------------------------------------------------------------------
+ActorPortName          SysPri   SystemID        PortPri PortNo PortKey PortState
+100GE3/0/15            32768    70cd-91ca-dc1b  32768   50     30      00111100
+100GE3/0/16            32768    70cd-91ca-dc1b  32768   49     30      00111100
+    
+Eth-Trunk50's state information is:
+Local:
+LAG ID: 50                  WorkingMode: LACP                                 
+Preempt Delay: Disabled     Hash arithmetic: According to ENHANCED            
+System Priority: 32768      System ID: c45e-5c94-2300                         
+Least Active-linknumber: 1  Max Active-linknumber: 8                          
+Operate status: up          Number Of Up Port In Trunk: 1                     
+--------------------------------------------------------------------------------
+ActorPortName          Status   PortType PortPri PortNo PortKey PortState Weight
+XGigabitEthernet2/0/6  Selected 1GE      32768   10     12849   10111100  1     
+
+Partner:
+--------------------------------------------------------------------------------
+ActorPortName          SysPri   SystemID        PortPri PortNo PortKey PortState
+XGigabitEthernet2/0/6  32768    1881-ed47-7e50  32768   5      1       00111100
+    
+Eth-Trunk33's state information is:
+Local:
+LAG ID: 33                  WorkingMode: LACP                                 
+Preempt Delay: Disabled     Hash arithmetic: According to ENHANCED            
+System Priority: 32768      System ID: c45e-5c94-2300                         
+Least Active-linknumber: 1  Max Active-linknumber: 8                          
+Operate status: up          Number Of Up Port In Trunk: 2                     
+--------------------------------------------------------------------------------
+ActorPortName          Status   PortType PortPri PortNo PortKey PortState Weight
+100GE4/0/10            Unselect 100GE    32768   11     8529    10100010  1     
+100GE4/0/11            Unselect 100GE    32768   16     8529    10100010  1     
+100GE4/0/12            Selected 100GE    32768   24     8529    10111100  1     
+100GE4/0/13            Selected 100GE    32768   25     8529    10111100  1     
+
+Partner:
+--------------------------------------------------------------------------------
+ActorPortName          SysPri   SystemID        PortPri PortNo PortKey PortState
+100GE4/0/10            0        0000-0000-0000  0       0      0       10100011
+100GE4/0/11            0        0000-0000-0000  0       0      0       10100011
+100GE4/0/12            65535    b4e9-b8cd-8a9c  255     89     1       10111100
+100GE4/0/13            65535    b4e9-b8cd-8a9c  255     93     1       10111100
+    
+Eth-Trunk29's state information is:
+Local:
+LAG ID: 29                  WorkingMode: LACP                                 
+Preempt Delay: Disabled     Hash arithmetic: According to ENHANCED            
+System Priority: 32768      System ID: c45e-5c94-2300                         
+Least Active-linknumber: 1  Max Active-linknumber: 8                          
+Operate status: up          Number Of Up Port In Trunk: 2                     
+--------------------------------------------------------------------------------
+ActorPortName          Status   PortType PortPri PortNo PortKey PortState Weight
+100GE4/0/17            Selected 100GE    32768   1      7505    10111100  1     
+100GE4/0/18            Selected 100GE    32768   19     7505    10111100  1     
+
+Partner:
+--------------------------------------------------------------------------------
+ActorPortName          SysPri   SystemID        PortPri PortNo PortKey PortState
+100GE4/0/17            32768    3458-4034-80f0  32768   11     1361    10111100
+100GE4/0/18            32768    3458-4034-80f0  32768   12     1361    10111100
+    
+Eth-Trunk35's state information is:
+Local:
+LAG ID: 35                  WorkingMode: LACP                                 
+Preempt Delay: Disabled     Hash arithmetic: According to ENHANCED            
+System Priority: 32768      System ID: c45e-5c94-2300                         
+Least Active-linknumber: 1  Max Active-linknumber: 8                          
+Operate status: up          Number Of Up Port In Trunk: 4                     
+--------------------------------------------------------------------------------
+ActorPortName          Status   PortType PortPri PortNo PortKey PortState Weight
+100GE4/0/4             Selected 100GE    32768   4      9041    10111100  1     
+100GE4/0/5             Selected 100GE    32768   8      9041    10111100  1     
+100GE4/0/6             Selected 100GE    32768   26     9041    10111100  1     
+100GE4/0/7             Selected 100GE    32768   28     9041    10111100  1     
+
+Partner:
+--------------------------------------------------------------------------------
+ActorPortName          SysPri   SystemID        PortPri PortNo PortKey PortState
+100GE4/0/4             32768    70cd-91ad-2bf8  32768   7      3       00111100
+100GE4/0/5             32768    70cd-91ad-2bf8  32768   6      3       00111100
+100GE4/0/6             32768    70cd-91ad-2bf8  32768   8      3       00111100
+100GE4/0/7             32768    70cd-91ad-2bf8  32768   9      3       00111100
+    
+Eth-Trunk99's state information is:
+Local:
+LAG ID: 99                  WorkingMode: LACP                                 
+Preempt Delay: Disabled     Hash arithmetic: According to ENHANCED            
+System Priority: 32768      System ID: c45e-5c94-2300                         
+Least Active-linknumber: 1  Max Active-linknumber: 8                          
+Operate status: up          Number Of Up Port In Trunk: 4                     
+--------------------------------------------------------------------------------
+ActorPortName          Status   PortType PortPri PortNo PortKey PortState Weight
+100GE3/0/1             Selected 100GE    32768   29     25425   10111100  1     
+100GE3/0/2             Selected 100GE    32768   30     25425   10111100  1     
+100GE3/0/3             Selected 100GE    32768   31     25425   10111100  1     
+100GE3/0/4             Selected 100GE    32768   32     25425   10111100  1     
+
+Partner:
+--------------------------------------------------------------------------------
+ActorPortName          SysPri   SystemID        PortPri PortNo PortKey PortState
+100GE3/0/1             32768    c0bc-9a51-9d57  32768   11     81      10111100
+100GE3/0/2             32768    c0bc-9a51-9d57  32768   8      81      10111100
+100GE3/0/3             32768    c0bc-9a51-9d57  32768   9      81      10111100
+100GE3/0/4             32768    c0bc-9a51-9d57  32768   10     81      10111100
+    
+Eth-Trunk36's state information is:
+WorkingMode: NORMAL         Hash arithmetic: According to ENHANCED            
+Least Active-linknumber: 1  Max Bandwidth-affected-linknumber: 8              
+Operate status: up          Number Of Up Port In Trunk: 1                     
+--------------------------------------------------------------------------------
+PortName                      Status      Weight 
+XGigabitEthernet2/0/5         Up          1      
+  
+Eth-Trunk100's state information is:
+Local:
+LAG ID: 100                 WorkingMode: LACP                                 
+Preempt Delay Time: 30      Hash arithmetic: According to ENHANCED            
+System Priority: 32768      System ID: c45e-5c94-2300                         
+Least Active-linknumber: 1  Max Active-linknumber: 8                          
+Operate status: down        Number Of Up Port In Trunk: 0                     
+--------------------------------------------------------------------------------
+ActorPortName          Status   PortType PortPri PortNo PortKey PortState Weight
+100GE3/0/11            Unselect 100GE    32768   22     25681   10100010  1     
+100GE3/0/12            Unselect 100GE    32768   23     25681   10100010  1     
+
+Partner:
+--------------------------------------------------------------------------------
+ActorPortName          SysPri   SystemID        PortPri PortNo PortKey PortState
+100GE3/0/11            0        0000-0000-0000  0       0      0       10100011
+100GE3/0/12            0        0000-0000-0000  0       0      0       10100011
+    
+Eth-Trunk109's state information is:
+Local:
+LAG ID: 109                 WorkingMode: LACP                                 
+Preempt Delay Time: 30      Hash arithmetic: According to ENHANCED            
+System Priority: 32768      System ID: c45e-5c94-2300                         
+Least Active-linknumber: 1  Max Active-linknumber: 8                          
+Operate status: down        Number Of Up Port In Trunk: 0                     
+--------------------------------------------------------------------------------
+ActorPortName          Status   PortType PortPri PortNo PortKey PortState Weight
+100GE4/0/14            Unselect 100GE    32768   34     27985   00100010  1     
+100GE4/0/15            Unselect 100GE    32768   35     27985   00100010  1     
+
+Partner:
+--------------------------------------------------------------------------------
+ActorPortName          SysPri   SystemID        PortPri PortNo PortKey PortState
+100GE4/0/14            0        0000-0000-0000  0       0      0       00100011
+100GE4/0/15            0        0000-0000-0000  0       0      0       00100011

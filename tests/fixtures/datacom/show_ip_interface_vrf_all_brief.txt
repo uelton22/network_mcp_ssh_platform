@@ -1,0 +1,15 @@
+
+Type Codes: P - primary, S - secondary, V - VRRP virtual address
+
+VRF-name          Interface-name                Logical-interface  Address           Type  State     
+-----------------------------------------------------------------------------------------------------
+global            mgmt 1/1/1                    mgmt-1/1/1         192.168.0.24/24   P     active    
+global            loopback 0                    loopback-0         100.75.9.247/32   P     active    
+global            BGP-NE8K-SP-VL805-lag-6       l3-vlan 805        172.16.8.13/30    P     active    
+global            BGP-NE8K-SP-VL905-VS01        l3-vlan 905        172.17.230.42/30  P     inactive  
+global            DF-ELETRONET-VL812-lag-10     l3-vlan 812        172.16.239.10/30  P     active    
+global            EQUINX-SP4                    l3-vlan 803        172.17.9.37/30    P     active    
+global            HYPER-CORE-STDA-VL884-lag-20  l3-vlan 884        172.16.4.22/30    P     inactive  
+global            OUT-TIM-BR-toDF-VL865-lag9    l3-vlan 865        172.17.9.166/30   P     active    
+VRF-INTERNET-208  loopback 6                    loopback-6         198.18.255.4/32   P     active    
+VRF-INTERNET-208  V002-VRF-SWT-BGP-SP-VL1208    l3-vlan 1208       172.17.235.2/30   P     active    

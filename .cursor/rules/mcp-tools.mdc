@@ -1,0 +1,53 @@
+---
+description: MCP tool design rules - stateless, atomic, normalized responses
+globs: src/mcp_server/**/*.py
+alwaysApply: false
+---
+
+# MCP Tool Design
+
+## Rules
+- Each tool performs exactly **one logical action**
+- Tools are **stateless** — no state between calls
+- Tools are **atomic** — succeed or fail completely
+- Complex operations go through the **Workflow Engine**
+- All tools validate parameters before execution
+- All tools return Pydantic-serialized JSON
+- Tool descriptions must be clear for both humans and AI
+
+## Vendor Auto-Detection
+- O parâmetro `vendor` é **sempre opcional** (`str | None = None`)
+- Se não fornecido → auto-detect via `VendorResolver`
+- Nunca exigir vendor como parâmetro obrigatório
+
+## Tool Registration Pattern
+
+```python
+@server.tool()
+async def get_interfaces(
+    device: str,
+    vendor: str | None = None,
+) -> list[dict]:
+    """Retrieve all interfaces. Vendor is auto-detected if not provided."""
+    driver = await get_driver_for_device(device, vendor)
+    interfaces = await driver.get_interfaces()
+    return [iface.model_dump() for iface in interfaces]
+```
+
+## Error Response Format
+
+```python
+{
+    "error": True,
+    "error_type": "connection_error",
+    "message": "Failed to connect to device core-01",
+    "device": "core-01"
+}
+```
+
+## Parameter Conventions
+- `device`: str — hostname or management IP
+- `vendor`: str | None — **optional**, auto-detected if not provided
+- `interface`: str — vendor-specific name (e.g., "GigabitEthernet0/0/1")
+- `vrf`: str — VRF name (default: "default")
+- `vlan`: int — VLAN ID

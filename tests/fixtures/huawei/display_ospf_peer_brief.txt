@@ -1,0 +1,49 @@
+
+         OSPF Process 1 with Router ID 172.16.4.250
+                  Peer Statistic Information
+ ----------------------------------------------------------------------------
+ Area Id          Interface                        Neighbor id      State    
+ 0.0.0.0          Vlanif701                        172.17.9.255     Full        
+ 0.0.0.0          Vlanif812                        100.76.24.255    Full        
+ 0.0.0.0          Vlanif814                        100.76.29.255    Full        
+ 0.0.0.0          Vlanif863                        100.76.4.240     Full        
+ 0.0.0.0          Vlanif862                        100.76.4.255     Full        
+ 0.0.0.0          Vlanif910                        100.76.4.249     Full        
+ 0.0.0.0          Vlanif888                        172.16.204.250   Full        
+ ----------------------------------------------------------------------------
+ Total Peer(s):     7
+
+         OSPF Process 2 with Router ID 198.18.255.255
+                  Peer Statistic Information
+ ----------------------------------------------------------------------------
+ Area Id          Interface                        Neighbor id      State    
+ ----------------------------------------------------------------------------
+ Total Peer(s):     0
+
+         OSPF Process 60 with Router ID 172.16.4.250
+                  Peer Statistic Information
+ ----------------------------------------------------------------------------
+ Area Id          Interface                        Neighbor id      State    
+ ----------------------------------------------------------------------------
+ Total Peer(s):     0
+
+         OSPF Process 80 with Router ID 198.18.255.3
+                  Peer Statistic Information
+ ----------------------------------------------------------------------------
+ Area Id          Interface                        Neighbor id      State    
+ ----------------------------------------------------------------------------
+ Total Peer(s):     0
+
+         OSPF Process 408 with Router ID 198.18.255.15
+                  Peer Statistic Information
+ ----------------------------------------------------------------------------
+ Area Id          Interface                        Neighbor id      State    
+ ----------------------------------------------------------------------------
+ Total Peer(s):     0
+
+         OSPF Process 60000 with Router ID 172.16.4.250
+                  Peer Statistic Information
+ ----------------------------------------------------------------------------
+ Area Id          Interface                        Neighbor id      State    
+ ----------------------------------------------------------------------------
+ Total Peer(s):     0   

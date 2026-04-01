@@ -1,0 +1,18 @@
+BGP router identifier 100.75.9.247, local AS number 61621, Admin Status: up
+
+ipv4 unicast statistics:
+   iBGP routes in    : 12          eBGP routes in    : 0           Eligible routes   : 12         
+   Ineligible routes : 0           Active routes     : 12          Advertised routes : 0          
+
+vpnv4 unicast statistics:
+   iBGP routes in    : 471         eBGP routes in    : 0           Eligible routes   : 514        
+   Ineligible routes : 0           Active routes     : 514         Advertised routes : 43         
+
+vpnv6 unicast statistics:
+   iBGP routes in    : 312         eBGP routes in    : 0           Eligible routes   : 314        
+   Ineligible routes : 0           Active routes     : 314         Advertised routes : 2          
+
+Neighbor                                 V  AS          MsgRcvd     MsgSent     Up/Down   State/PfxRcd
+------------------------------------------------------------------------------------------------------
+172.16.4.38                              4  61621       669749      778255      01d04h38m           795
+172.17.9.162                             4  61621       313466      366493      01w03d21h             0

@@ -1,0 +1,286 @@
+PHY: Physical
+*down: administratively down
+^down: standby
+~down: LDT down
+-down: link flap down
+#down: LBDT down
+(l): loopback
+(s): spoofing
+(E): E-Trunk down
+(b): BFD down
+(e): ETHOAM down
+(dl): DLDP down
+(d): Dampening Suppressed
+(ld): LDT block
+(lb): LBDT block
+(lp): Loop-detect block
+(o): Observe-port forwarding down
+InUti/OutUti: input utility/output utility
+Interface                   PHY   Protocol  InUti OutUti   inErrors  outErrors
+Eth-Trunk3                  down  down         0%     0%    2933512          0
+  100GE4/0/0                down  down         0%     0%     123158          0
+  100GE4/0/1                down  down         0%     0%    2235611          0
+  100GE4/0/2                down  down         0%     0%     314207          0
+  100GE4/0/3                down  down         0%     0%     260536          0
+Eth-Trunk4                  up    up       24.14%  2.75%          0          0
+  100GE3/0/9                up    up       24.14%  2.75%          0          0
+Eth-Trunk6                  up    up       33.21% 31.15%       1178          0
+  100GE4/0/22               up    up       33.40% 32.37%        698          0
+  100GE4/0/23               up    up       33.02% 29.93%        480          0
+Eth-Trunk11                 up    up        1.02%  8.84%     184963          0
+  100GE3/0/23               up    up        1.02%  8.84%     184963          0
+Eth-Trunk16                 up    up        1.83% 11.36%          0          0
+  100GE3/0/21               up    up        1.83% 11.36%          0          0
+Eth-Trunk20                 up    up       14.41%  0.21%          0          0
+  XGigabitEthernet2/0/3     up    up       14.41%  0.18%          0          0
+  XGigabitEthernet2/0/4     up    up       14.40%  0.23%          0          0
+Eth-Trunk29                 up    up        3.42%  3.42%          0          0
+  100GE4/0/17               up    up        3.38%  3.46%          0          0
+  100GE4/0/18               up    up        3.47%  3.38%          0          0
+Eth-Trunk29.328             up    down         0%     0%          0          0
+Eth-Trunk29.420             up    up           0%     0%          0          0
+Eth-Trunk29.421             up    up           0%     0%          0          0
+Eth-Trunk29.422             up    up           0%     0%          0          0
+Eth-Trunk29.1420            up    up           0%     0%          0          0
+Eth-Trunk29.3302            up    up        2.97%  0.41%          0          0
+Eth-Trunk29.3304            up    up           0%     0%          0          0
+Eth-Trunk29.3305            up    up           0%     0%          0          0
+Eth-Trunk29.3306            up    up           0%     0%          0          0
+Eth-Trunk29.3307            up    up           0%     0%          0          0
+Eth-Trunk29.3308            up    up           0%     0%          0          0
+Eth-Trunk29.3310            up    up           0%     0%          0          0
+Eth-Trunk29.3312            up    up           0%     0%          0          0
+Eth-Trunk30                 up    up       10.95%  0.16%          0          0
+  100GE3/0/10               up    up       10.95%  0.16%          0          0
+Eth-Trunk31                 up    up       38.31%  9.40%          0          0
+  100GE3/0/8                up    up       38.31%  9.40%          0          0
+Eth-Trunk32                 up    up        9.46%  6.44%         13          0
+  100GE3/0/15               up    up        9.64%  6.52%          0          0
+  100GE3/0/16               up    up        9.28%  6.37%         13          0
+Eth-Trunk33                 up    up        7.13%  2.52%          0          0
+  100GE4/0/10               down  down         0%     0%          0          0
+  100GE4/0/11               down  down         0%     0%          0          0
+  100GE4/0/12               up    up        7.08%  2.66%          0          0
+  100GE4/0/13               up    up        7.19%  2.38%          0          0
+Eth-Trunk34                 up    up           0%  0.02%          0          0
+  100GE3/0/0                up    up           0%  0.02%          0          0
+Eth-Trunk34.66              up    down         0%     0%          0          0
+Eth-Trunk34.400             up    up           0%     0%          0          0
+Eth-Trunk34.666             up    down         0%     0%          0          0
+Eth-Trunk34.777             up    up           0%     0%          0          0
+Eth-Trunk34.1666            up    up           0%     0%          0          0
+Eth-Trunk35                 up    up        5.07% 14.27%      13192          0
+  100GE4/0/4                up    up        5.01% 11.44%          7          0
+  100GE4/0/5                up    up        4.78% 12.50%      13174          0
+  100GE4/0/6                up    up        5.20% 15.97%          3          0
+  100GE4/0/7                up    up        5.31% 17.16%          8          0
+Eth-Trunk36                 up    up        0.16%  0.57%          8          0
+  XGigabitEthernet2/0/5     up    up        0.16%  0.57%          8          0
+Eth-Trunk36.7               up    up           0%     0%          0          0
+Eth-Trunk36.55              up    up           0%     0%          0          0
+Eth-Trunk36.70              up    up           0%     0%          0          0
+Eth-Trunk36.441             up    up           0%     0%          0          0
+Eth-Trunk36.442             up    up           0%     0%          0          0
+Eth-Trunk36.443             up    up           0%     0%          0          0
+Eth-Trunk36.555             up    up           0%     0%          0          0
+Eth-Trunk36.810             up    up           0%     0%          0          0
+Eth-Trunk36.818             up    up           0%     0%          0          0
+Eth-Trunk36.2103            up    up           0%     0%          0          0
+Eth-Trunk36.3310            up    up           0%     0%          0          0
+Eth-Trunk36.3500            up    up           0%     0%          0          0
+Eth-Trunk36.3501            up    up           0%     0%          0          0
+Eth-Trunk36.3502            up    up           0%     0%          0          0
+Eth-Trunk36.3505            up    up           0%     0%          0          0
+Eth-Trunk36.3600            up    up           0%     0%          0          0
+Eth-Trunk50                 up    up        0.06%  0.72%          0          0
+  XGigabitEthernet2/0/6     up    up        0.06%  0.72%          0          0
+Eth-Trunk99                 up    up       27.60% 31.87%      81698          0
+  100GE3/0/1                up    up       27.50% 26.68%          0          0
+  100GE3/0/2                up    up       27.33% 29.60%          0          0
+  100GE3/0/3                up    up       27.96% 34.55%          0          0
+  100GE3/0/4                up    up       27.59% 36.65%      81698          0
+Eth-Trunk99.55              up    up           0%     0%          0          0
+Eth-Trunk99.98              up    up           0%     0%          0          0
+Eth-Trunk99.301             up    up           0%     0%          0          0
+Eth-Trunk99.302             up    up           0%     0%          0          0
+Eth-Trunk99.304             up    up           0%     0%          0          0
+Eth-Trunk99.306             up    up           0%     0%          0          0
+Eth-Trunk99.307             up    up           0%     0%          0          0
+Eth-Trunk99.314             up    up           0%     0%          0          0
+Eth-Trunk99.317             up    up           0%     0%          0          0
+Eth-Trunk99.318             up    up           0%     0%          0          0
+Eth-Trunk99.319             up    up           0%     0%          0          0
+Eth-Trunk99.320             up    up           0%     0%          0          0
+Eth-Trunk99.321             up    up           0%     0%          0          0
+Eth-Trunk99.322             up    up           0%     0%          0          0
+Eth-Trunk99.324             up    up           0%     0%          0          0
+Eth-Trunk99.328             up    up           0%     0%          0          0
+Eth-Trunk99.336             up    up           0%     0%          0          0
+Eth-Trunk99.338             up    up           0%     0%          0          0
+Eth-Trunk99.340             up    up           0%     0%          0          0
+Eth-Trunk99.341             up    up           0%     0%          0          0
+Eth-Trunk99.342             up    up           0%     0%          0          0
+Eth-Trunk99.347             up    up           0%     0%          0          0
+Eth-Trunk99.354             up    up           0%     0%          0          0
+Eth-Trunk99.359             up    up           0%     0%          0          0
+Eth-Trunk99.360             up    up           0%     0%          0          0
+Eth-Trunk99.361             up    up           0%     0%          0          0
+Eth-Trunk99.367             up    up           0%     0%          0          0
+Eth-Trunk99.381             up    up           0%     0%          0          0
+Eth-Trunk99.382             up    up           0%     0%          0          0
+Eth-Trunk99.400             up    up           0%     0%          0          0
+Eth-Trunk99.401             up    up           0%     0%          0          0
+Eth-Trunk99.413             up    up           0%     0%          0          0
+Eth-Trunk99.414             up    up           0%     0%          0          0
+Eth-Trunk99.416             up    up           0%     0%          0          0
+Eth-Trunk99.429             up    up        0.23%  0.05%          0          0
+Eth-Trunk99.439             *down down         0%     0%          0          0
+Eth-Trunk99.453             up    up           0%     0%          0          0
+Eth-Trunk99.454             up    up           0%     0%          0          0
+Eth-Trunk99.622             up    up           0%     0%          0          0
+Eth-Trunk99.758             up    up           0%     0%          0          0
+Eth-Trunk99.759             up    up           0%     0%          0          0
+Eth-Trunk99.778             up    up           0%     0%          0          0
+Eth-Trunk99.853             up    up           0%     0%          0          0
+Eth-Trunk99.1002            up    up        1.27%  1.75%          0          0
+Eth-Trunk99.1008            up    up           0%     0%          0          0
+Eth-Trunk99.1107            up    up           0%     0%          0          0
+Eth-Trunk99.1112            up    up           0%     0%          0          0
+Eth-Trunk99.1130            up    up           0%     0%          0          0
+Eth-Trunk99.1138            up    up           0%     0%          0          0
+Eth-Trunk99.1141            up    up           0%     0%          0          0
+Eth-Trunk99.1153            up    up        0.12%  0.04%          0          0
+Eth-Trunk99.1160            up    up           0%     0%          0          0
+Eth-Trunk99.1171            up    up           0%     0%          0          0
+Eth-Trunk99.1181            up    up           0%     0%          0          0
+Eth-Trunk99.1190            up    up           0%     0%          0          0
+Eth-Trunk99.1191            up    up        0.80%  0.02%          0          0
+Eth-Trunk99.1199            up    up        0.04%  0.03%          0          0
+Eth-Trunk99.1208            up    up           0%     0%          0          0
+Eth-Trunk99.1295            up    up           0%     0%          0          0
+Eth-Trunk99.1300            up    up           0%     0%          0          0
+Eth-Trunk99.1304            up    up           0%     0%          0          0
+Eth-Trunk99.1307            up    up        1.00%  2.64%          0          0
+Eth-Trunk99.1408            up    up        0.42%  0.04%          0          0
+Eth-Trunk99.1540            up    up           0%     0%          0          0
+Eth-Trunk99.2602            up    up           0%     0%          0          0
+Eth-Trunk99.2606            up    up           0%     0%          0          0
+Eth-Trunk99.2607            up    up           0%     0%          0          0
+Eth-Trunk99.2608            up    up           0%     0%          0          0
+Eth-Trunk99.2612            up    up           0%     0%          0          0
+Eth-Trunk99.3001            up    up           0%     0%          0          0
+Eth-Trunk99.3009            up    up           0%     0%          0          0
+Eth-Trunk99.3090            up    up        0.01%  0.83%          0          0
+Eth-Trunk99.3251            up    up           0%     0%          0          0
+Eth-Trunk99.3310            up    up           0%     0%          0          0
+Eth-Trunk99.3500            up    up           0%     0%          0          0
+Eth-Trunk99.3801            up    up           0%     0%          0          0
+Eth-Trunk99.3807            up    up           0%     0%          0          0
+Eth-Trunk99.4002            up    up           0%     0%          0          0
+Eth-Trunk99.4010            up    up           0%     0%          0          0
+Eth-Trunk99.4013            up    up           0%     0%          0          0
+Eth-Trunk100                down  down         0%     0%          0          0
+  100GE3/0/11               down  down         0%     0%          0          0
+  100GE3/0/12               down  down         0%     0%          0          0
+Eth-Trunk100.420            down  down         0%     0%          0          0
+Eth-Trunk109                down  down         0%     0%          0          0
+  100GE4/0/14               down  down         0%     0%          0          0
+  100GE4/0/15               down  down         0%     0%          0          0
+Eth-Trunk109.3302           *down down         0%     0%          0          0
+Ethernet0/0/0               up    down      0.01%     0%         20          0
+LoopBack0                   up    up(s)        0%     0%          0          0
+LoopBack20                  up    up(s)        0%     0%          0          0
+LoopBack308                 up    up(s)        0%     0%          0          0
+LoopBack408                 up    up(s)        0%     0%          0          0
+NULL0                       up    up(s)        0%     0%          0          0
+Tunnel425                   up    up           --     --          0          0
+Tunnel4250                  up    up           --     --          0          0
+Virtual-Ethernet2/0/100     up    down         0%     0%          0          0
+Virtual-Ethernet2/0/100.420 up    up           0%     0%          0          0
+Virtual-Ethernet2/0/420     up    down         0%     0%          0          0
+Virtual-Ethernet2/0/420.420 up    up           0%     0%          0          0
+Vlanif123                   up    up           --     --          0          0
+Vlanif666                   up    up           --     --          0          0
+Vlanif701                   up    up           --     --          0          0
+Vlanif702                   down  down         --     --          0          0
+Vlanif812                   up    up           --     --          0          0
+Vlanif814                   up    up           --     --          0          0
+Vlanif855                   down  down         --     --          0          0
+Vlanif862                   up    up           --     --          0          0
+Vlanif863                   up    up           --     --          0          0
+Vlanif888                   up    up           --     --          0          0
+Vlanif907                   down  down         --     --          0          0
+Vlanif910                   up    up           --     --          0          0
+Vlanif4020                  up    up           --     --          0          0
+XGigabitEthernet2/0/0       up    up        0.08%  0.09%          0          0
+XGigabitEthernet2/0/0.62    up    up           0%     0%          0          0
+XGigabitEthernet2/0/0.100   up    up           0%     0%          0          0
+XGigabitEthernet2/0/0.555   up    up           0%     0%          0          0
+XGigabitEthernet2/0/0.556   up    up           0%     0%          0          0
+XGigabitEthernet2/0/0.777   up    up           0%     0%          0          0
+XGigabitEthernet2/0/0.787   up    up           0%     0%          0          0
+XGigabitEthernet2/0/0.790   up    up           0%     0%          0          0
+XGigabitEthernet2/0/0.990   up    up           0%     0%          0          0
+XGigabitEthernet2/0/0.991   up    up           0%     0%          0          0
+XGigabitEthernet2/0/1       *down down         0%     0%          0          0
+XGigabitEthernet2/0/2       *down down         0%     0%          0          0
+XGigabitEthernet2/0/7       down  down         0%     0%          0          0
+XGigabitEthernet2/0/8       down  down         0%     0%          0          0
+XGigabitEthernet2/0/9       down  down         0%     0%          0          0
+XGigabitEthernet2/0/10      down  down         0%     0%          0          0
+XGigabitEthernet2/0/11      down  down         0%     0%          0          0
+XGigabitEthernet2/0/12      down  down         0%     0%          0          0
+XGigabitEthernet2/0/13      down  down         0%     0%          0          0
+XGigabitEthernet2/0/14      down  down         0%     0%          0          0
+XGigabitEthernet2/0/15      down  down         0%     0%          0          0
+XGigabitEthernet2/0/16      down  down         0%     0%          0          0
+XGigabitEthernet2/0/17      down  down         0%     0%          0          0
+XGigabitEthernet2/0/18      down  down         0%     0%          0          0
+XGigabitEthernet2/0/19      down  down         0%     0%          0          0
+XGigabitEthernet2/0/20      down  down         0%     0%          0          0
+XGigabitEthernet2/0/21      down  down         0%     0%          0          0
+XGigabitEthernet2/0/22      down  down         0%     0%          0          0
+XGigabitEthernet2/0/23      down  down         0%     0%          0          0
+XGigabitEthernet2/0/24      down  down         0%     0%          0          0
+XGigabitEthernet2/0/25      down  down         0%     0%          0          0
+XGigabitEthernet2/0/26      down  down         0%     0%          0          0
+XGigabitEthernet2/0/27      down  down         0%     0%          0          0
+XGigabitEthernet2/0/28      down  down         0%     0%          0          0
+XGigabitEthernet2/0/29      down  down         0%     0%          0          0
+XGigabitEthernet2/0/30      down  down         0%     0%          0          0
+XGigabitEthernet2/0/31      down  down         0%     0%          0          0
+XGigabitEthernet2/0/32      down  down         0%     0%          0          0
+XGigabitEthernet2/0/33      down  down         0%     0%          0          0
+XGigabitEthernet2/0/34      down  down         0%     0%          0          0
+XGigabitEthernet2/0/35      down  down         0%     0%          0          0
+XGigabitEthernet2/0/36      down  down         0%     0%          0          0
+XGigabitEthernet2/0/37      down  down         0%     0%          0          0
+XGigabitEthernet2/0/38      down  down         0%     0%          0          0
+XGigabitEthernet2/0/39      down  down         0%     0%          0          0
+XGigabitEthernet2/0/40      down  down         0%     0%          0          0
+XGigabitEthernet2/0/41      down  down         0%     0%          0          0
+XGigabitEthernet2/0/42      down  down         0%     0%          0          0
+XGigabitEthernet2/0/43      down  down         0%     0%          0          0
+XGigabitEthernet2/0/44      up    up           0%     0%          0          0
+XGigabitEthernet2/0/45      up    up           0%     0%          0          0
+XGigabitEthernet2/0/46      up    up           0%     0%          0          0
+XGigabitEthernet2/0/47      down  down         0%     0%          0          0
+100GE3/0/5                  *down down         0%     0%          0          0
+100GE3/0/6                  down  down         0%     0%          0          0
+100GE3/0/7                  *down down         0%     0%          0          0
+100GE3/0/13                 *down down         0%     0%          0          0
+100GE3/0/14                 *down down         0%     0%          0          0
+100GE3/0/17                 up    up           0%     0%          0          0
+100GE3/0/17.344             up    up           0%     0%          0          0
+100GE3/0/17.3614            up    up           0%     0%          0          0
+100GE3/0/17.4013            up    up           0%     0%          0          0
+100GE3/0/18                 down  down         0%     0%          0          0
+100GE3/0/19                 down  down         0%     0%          0          0
+100GE3/0/20                 down  down         0%     0%          0          0
+100GE3/0/22                 down  down         0%     0%          0          0
+100GE4/0/8                  down  down         0%     0%          0          0
+100GE4/0/9                  down  down         0%     0%          0          0
+100GE4/0/16                 down  down         0%     0%          0          0
+100GE4/0/19                 down  down         0%     0%          0          0
+100GE4/0/20                 *down down         0%     0%          0          0
+100GE4/0/21                 *down down         0%     0%          0          0

@@ -1,0 +1,38 @@
+
+Aggregation Status:
+active - member is aggregated;
+inactive - member is not aggregated;
+
+LACP Status:
+active - the link is selected in a bundle;
+inactive - the link is not selected in a bundle;
+bundle failed - LACP failed to add the link to the bundle;
+standby - the link is selected as standby;
+incompatible - the link properties are not compatible with other links in the bundle;
+too few links - the number of active links is less than minimum active links;
+disabled - the LACP signalling is disabled for the link;
+no partner info - the link has not received information from its LACP protocol partner;
+partner indiv - the LACP protocol partner has indicated that the link is individual;
+max lt min - the maximum number of links allowed is less than the minimum number of links;
+different lag id - the Link Aggregation Group ID is different to that of the highest priority link;
+connected - this interface is connected to another interface that is also configured in the bundle;
+
+LAG                                   Oper    Aggregation  LACP      
+ID   Interface Name                   Status  Status       Status    
+---------------------------------------------------------------------
+1    hundred-gigabit-ethernet-1/1/31  up      active       active    
+     hundred-gigabit-ethernet-1/1/32  up      active       active    
+3    hundred-gigabit-ethernet-1/1/12  up      active       active    
+4    hundred-gigabit-ethernet-1/1/28  down    inactive     inactive  
+5    ten-gigabit-ethernet-1/1/2       up      active       active    
+6    hundred-gigabit-ethernet-1/1/21  up      active       active    
+     hundred-gigabit-ethernet-1/1/22  up      active       active    
+     hundred-gigabit-ethernet-1/1/23  up      active       active    
+     hundred-gigabit-ethernet-1/1/24  up      active       active    
+7    hundred-gigabit-ethernet-1/1/16  up      active       active    
+8    hundred-gigabit-ethernet-1/1/25  up      active       active    
+     hundred-gigabit-ethernet-1/1/26  up      active       active    
+9    hundred-gigabit-ethernet-1/1/10  up      active       active    
+10   hundred-gigabit-ethernet-1/1/1   up      active       active    
+     hundred-gigabit-ethernet-1/1/2   up      active       active    
+20   hundred-gigabit-ethernet-1/1/6   down    inactive     inactive 

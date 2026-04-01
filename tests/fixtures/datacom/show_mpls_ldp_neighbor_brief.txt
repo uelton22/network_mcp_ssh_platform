@@ -1,0 +1,35 @@
+
+Neighbor LDP-ID   State         Nbr type
+----------------- ------------- ---------------
+100.76.44.254:0   Operational   linked/targeted
+100.76.129.247:0  Operational   linked/targeted
+100.76.129.249:0  Operational   linked/targeted
+100.76.129.254:0  Operational   linked/targeted
+100.76.154.255:0  Operational   linked/targeted
+172.16.129.255:0  Operational   linked         
+100.76.4.255:0    Operational   targeted       
+100.76.189.255:0  Operational   targeted       
+100.75.34.255:0   Operational   targeted       
+100.76.169.254:0  Operational   targeted       
+100.76.164.254:0  Operational   targeted       
+100.76.164.255:0  Operational   targeted       
+100.76.29.255:0   Operational   targeted       
+100.76.44.255:0   Operational   targeted       
+100.76.169.255:0  Operational   targeted       
+100.76.169.250:0  Operational   targeted       
+100.76.129.250:0  Operational   targeted       
+100.76.24.255:0   Operational   targeted       
+100.76.54.254:0   Operational   targeted       
+100.76.4.249:0    Operational   targeted       
+100.75.9.254:0    Operational   targeted       
+100.76.129.248:0  Operational   targeted       
+100.76.4.240:0    Operational   targeted       
+100.76.189.250:0  Operational   targeted       
+100.75.9.248:0    Operational   targeted       
+100.76.189.249:0  Operational   targeted       
+100.75.14.252:0   Operational   targeted       
+100.76.189.247:0  Operational   targeted       
+172.16.4.250:0    Operational   targeted       
+172.17.9.252:0    Operational   targeted       
+100.76.129.240:0  Operational   targeted       
+172.17.9.34:0     Operational   targeted

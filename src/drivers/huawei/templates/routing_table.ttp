@@ -1,0 +1,3 @@
+<group name="routes" method="table">
+{{ destination | IP }}/{{ mask }}  {{ protocol }}  {{ preference }}  {{ metric }}  {{ flags | re("\\S*") }}  {{ next_hop }}  {{ interface }}
+</group>
